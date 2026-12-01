@@ -49,3 +49,7 @@ Deploy it to any host that runs Node and has a **persistent disk** for the `data
 - `DATA_DIR`: a path on the persistent disk
 - `COOKIE_SECURE=true` when the site is served over HTTPS (it should be)
 - `APP_URL`: your public address, so invoice links point to the right place
+
+## Web demo
+
+`python3 demo/build.py yard-bros-crm.html` builds a single-file demo of the app. It needs no server: `demo/backend.js` answers the app's requests from sample data kept in the viewer's browser. The demo is for showing the app to people, not for running the business.
