@@ -1,7 +1,7 @@
 """Builds a single-file web demo of the Yard Bros CRM (no server needed).
 
 The demo uses demo/backend.js in place of server.js and keeps its data in the
-viewer's browser. Usage: python3 demo/build.py OUTPUT.html
+viewer's browser. Usage: python3 demo/build.py OUTPUT.html [--standalone]
 """
 import base64, pathlib, sys
 
@@ -51,5 +51,10 @@ html = f"""<title>Yard Bros CRM</title>
 <script>{read("demo/backend.js")}</script>
 <script>{app}</script>
 """
+if "--standalone" in sys.argv:
+    # A complete HTML document, for hosting on its own (e.g. GitHub Pages).
+    html = ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            f'<link rel="icon" href="{logo}">\n</head>\n<body>\n{html}</body>\n</html>\n')
 pathlib.Path(sys.argv[1]).write_text(html)
 print("wrote", sys.argv[1], len(html), "bytes")

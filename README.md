@@ -52,4 +52,6 @@ Deploy it to any host that runs Node and has a **persistent disk** for the `data
 
 ## Web demo
 
-`python3 demo/build.py yard-bros-crm.html` builds a single-file demo of the app. It needs no server: `demo/backend.js` answers the app's requests from sample data kept in the viewer's browser. The demo is for showing the app to people, not for running the business.
+`python3 demo/build.py docs/index.html --standalone` builds a single-file demo of the app. It needs no server: `demo/backend.js` answers the app's requests from sample data kept in the viewer's browser. The demo is for showing the app to people, not for running the business.
+
+The built demo is in `docs/` and is served by GitHub Pages at https://leviduntsch87.github.io/Yard-Bros/ (Settings → Pages → Deploy from a branch → `/docs`). Rebuild it after changing the app.

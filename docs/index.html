@@ -1,0 +1,1708 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IllhcmQgQnJvcyBsb2dvIj4KICA8ZGVmcz4KICAgIDxjbGlwUGF0aCBpZD0icmluZyI+PGNpcmNsZSBjeD0iMjAwIiBjeT0iMTcwIiByPSIxMzgiLz48L2NsaXBQYXRoPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSIxNzAiIHI9IjE1MCIgZmlsbD0iI2ZmZiIvPgogIDxwYXRoIGQ9Ik02MiAyMjIgQTE0MiAxNDIgMCAxIDEgMzM4IDIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ0YTFmIiBzdHJva2Utd2lkdGg9IjEwIi8+CiAgPHBhdGggZD0iTTgwIDIyNiBBMTI0IDEyNCAwIDEgMSAzMjAgMjI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM1ZmE4MmUiIHN0cm9rZS13aWR0aD0iNSIvPgogIDxnIGNsaXAtcGF0aD0idXJsKCNyaW5nKSIgZmlsbD0iIzFkNGExZiI+CiAgICA8IS0tIGxlZnQgYnJvIC0tPgogICAgPHBhdGggZD0iTTEzNCA3NiBxMjItMTIgNDQgMCBsMiA4IGg4IHY2IGgtNTYgeiIvPgogICAgPGNpcmNsZSBjeD0iMTU3IiBjeT0iOTgiIHI9IjIwIi8+CiAgICA8cGF0aCBkPSJNMTE4IDE0MCBxNC0yMiAyNC0yNCBoMzAgcTIwIDIgMjQgMjQgbDQgMTAwIGgtOTAgeiIvPgogICAgPCEtLSByaWdodCBicm8gLS0+CiAgICA8cGF0aCBkPSJNMjE0IDEwNCBxMTgtMTAgMzYgMCBsMiA3IGg3IHY1IGgtNDcgeiIvPgogICAgPGNpcmNsZSBjeD0iMjMyIiBjeT0iMTIyIiByPSIxNyIvPgogICAgPHBhdGggZD0iTTIwMiAxNTggcTQtMTggMjAtMTkgaDIyIHExNiAxIDIwIDE5IGw0IDgyIGgtNzAgeiIvPgogIDwvZz4KICA8ZyBmaWxsPSIjNWZhODJlIj4KICAgIDxwYXRoIGQ9Ik05MCAyMzIgbDEwLTM0IDQgMzAgOC00MCA2IDM4IDEwLTMwIDIgMzAgMTItMzYgNCAzNCAxMC0yNiA0IDI4IDE0LTM4IDIgMzYgMTAtMzAgNiAzMiAxMC00MCA0IDM2IDEyLTMwIDIgMzAgMTAtMzQgNiAzMiA4LTI4IDQgMjggMTQtMzYgMCAzNiAxMC0yNCA0IDIyIHoiLz4KICA8L2c+CiAgPHRleHQgeD0iMjAwIiB5PSIyOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCBCbGFjaywgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSI5NiIgZmlsbD0iIzFkNGExZiIgbGV0dGVyLXNwYWNpbmc9IjIiPllBUkQ8L3RleHQ+CiAgPHJlY3QgeD0iNzAiIHk9IjMxOCIgd2lkdGg9IjU2IiBoZWlnaHQ9IjUiIGZpbGw9IiM1ZmE4MmUiLz48cmVjdCB4PSI3OCIgeT0iMzMwIiB3aWR0aD0iNDgiIGhlaWdodD0iNSIgZmlsbD0iIzVmYTgyZSIvPgogIDxyZWN0IHg9IjI3NCIgeT0iMzE4IiB3aWR0aD0iNTYiIGhlaWdodD0iNSIgZmlsbD0iIzVmYTgyZSIvPjxyZWN0IHg9IjI3NCIgeT0iMzMwIiB3aWR0aD0iNDgiIGhlaWdodD0iNSIgZmlsbD0iIzVmYTgyZSIvPgogIDx0ZXh0IHg9IjIwMCIgeT0iMzQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwgQmxhY2ssIEFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iNDYiIGZpbGw9IiM1ZmE4MmUiIGxldHRlci1zcGFjaW5nPSI2Ij5CUk9TPC90ZXh0PgogIDxwYXRoIGQ9Ik0xODAgMzkyIGw4LTMwIDYgMjIgNi0zMCA2IDMwIDYtMjIgOCAzMCB6IiBmaWxsPSIjNWZhODJlIi8+Cjwvc3ZnPgo=">
+</head>
+<body>
+<title>Yard Bros CRM</title>
+<meta name="theme-color" content="#1d4a1f">
+<style>:root {
+  --green-900: #1d4a1f;
+  --green-800: #245a26;
+  --green-600: #3f8a24;
+  --green-500: #5fa82e;
+  --green-100: #e6f2dc;
+  --green-50: #f3f8ef;
+  --bg: #f4f6f1;
+  --surface: #ffffff;
+  --text: #1c2a1c;
+  --muted: #5b6b5b;
+  --border: #dfe6da;
+  --danger: #b3261e;
+  --danger-bg: #fde4e1;
+  --warn: #9a6400;
+  --warn-bg: #fff1d6;
+  --info: #1e5aa8;
+  --info-bg: #e3eefc;
+  --radius: 10px;
+  --shadow: 0 1px 2px rgba(20, 40, 20, .06), 0 2px 8px rgba(20, 40, 20, .05);
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+a { color: var(--green-600); }
+h1, h2, h3 { margin: 0; line-height: 1.2; }
+h1 { font-size: 24px; }
+h2 { font-size: 18px; }
+h3 { font-size: 15px; }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+.hidden { display: none !important; }
+
+/* ---------- buttons & forms ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  font: 600 14px/1 inherit; font-family: inherit;
+  padding: 10px 14px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); cursor: pointer; text-decoration: none;
+  min-height: 40px; white-space: nowrap;
+}
+.btn:hover { background: var(--green-50); }
+.btn.primary { background: var(--green-900); border-color: var(--green-900); color: #fff; }
+.btn.primary:hover { background: var(--green-800); }
+.btn.accent { background: var(--green-500); border-color: var(--green-500); color: #fff; }
+.btn.accent:hover { background: var(--green-600); }
+.btn.danger { color: var(--danger); border-color: #efc4bf; }
+.btn.danger:hover { background: var(--danger-bg); }
+.btn.ghost { border-color: transparent; background: transparent; }
+.btn.sm { padding: 6px 10px; min-height: 32px; font-size: 13px; }
+.btn:disabled { opacity: .55; cursor: not-allowed; }
+
+label { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 4px; }
+input, select, textarea {
+  width: 100%; font: inherit; color: var(--text);
+  padding: 9px 11px; border: 1px solid var(--border); border-radius: 8px; background: #fff;
+}
+input:focus, select:focus, textarea:focus, .btn:focus-visible {
+  outline: 2px solid var(--green-500); outline-offset: 1px; border-color: var(--green-500);
+}
+textarea { min-height: 80px; resize: vertical; }
+.field { margin-bottom: 14px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+.grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 14px; }
+.span2 { grid-column: span 2; }
+.form-section { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--green-600); margin: 6px 0 10px; }
+.error { background: var(--danger-bg); color: var(--danger); padding: 9px 12px; border-radius: 8px; margin-bottom: 12px; font-size: 14px; }
+
+/* ---------- auth screen ---------- */
+.auth-wrap { min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; }
+.auth-card { width: 100%; max-width: 400px; background: var(--surface); border-radius: 16px; padding: 28px 24px; box-shadow: var(--shadow); }
+.auth-card .logo { width: 150px; height: 150px; object-fit: contain; display: block; margin: 0 auto 8px; }
+.auth-card h1 { text-align: center; color: var(--green-900); margin-bottom: 4px; }
+.auth-card p.lead { text-align: center; margin: 0 0 20px; }
+.auth-card .btn { width: 100%; }
+
+/* ---------- app shell ---------- */
+.shell { display: grid; grid-template-columns: 232px 1fr; min-height: 100vh; }
+.sidebar {
+  background: var(--green-900); color: #dfeed6; padding: 18px 12px;
+  position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column;
+}
+.brand { display: flex; align-items: center; gap: 10px; padding: 0 6px 18px; }
+.brand img { width: 48px; height: 48px; object-fit: contain; background: #fff; border-radius: 50%; padding: 2px; }
+.brand b { display: block; color: #fff; font-size: 17px; letter-spacing: .02em; }
+.brand span { font-size: 12px; color: #a8c99a; }
+.nav a {
+  display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 8px;
+  color: #dfeed6; text-decoration: none; font-weight: 600; margin-bottom: 2px;
+}
+.nav a svg { width: 18px; height: 18px; flex: none; }
+.nav a:hover { background: rgba(255,255,255,.08); }
+.nav a.active { background: var(--green-500); color: #fff; }
+.sidebar .me { margin-top: auto; padding: 12px 8px 0; border-top: 1px solid rgba(255,255,255,.12); font-size: 13px; }
+.sidebar .me b { color: #fff; display: block; margin-bottom: 4px; }
+.sidebar .me .pill { background: var(--green-500); color: #fff; }
+.sidebar .me .btn { margin-top: 8px; width: 100%; background: transparent; color: #dfeed6; border-color: rgba(255,255,255,.2); }
+.sidebar .me .btn:hover { background: rgba(255,255,255,.08); }
+
+.main { padding: 24px 28px 48px; min-width: 0; }
+.page-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+.page-head .actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+.topbar { display: none; }
+.mobile-nav { display: none; }
+
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+.card .card-head { padding: 14px 16px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.card .card-body { padding: 14px 16px; }
+.empty { padding: 22px 16px; text-align: center; color: var(--muted); }
+
+/* ---------- dashboard ---------- */
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+.stat { padding: 14px 16px; }
+.stat .k { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; }
+.stat .v { font-size: 26px; font-weight: 800; color: var(--green-900); margin-top: 4px; font-variant-numeric: tabular-nums; }
+.stat .s { font-size: 13px; color: var(--muted); }
+.dash-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; }
+.list-row { display: flex; gap: 12px; align-items: center; padding: 11px 16px; border-bottom: 1px solid var(--border); cursor: pointer; }
+.list-row:last-child { border-bottom: 0; }
+.list-row:hover { background: var(--green-50); }
+.list-row .time { font-weight: 700; color: var(--green-900); min-width: 64px; font-variant-numeric: tabular-nums; }
+.list-row .grow { flex: 1; min-width: 0; }
+.list-row .grow b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.funnel { display: flex; flex-direction: column; gap: 8px; }
+.funnel-row { display: grid; grid-template-columns: 110px 1fr 40px; gap: 10px; align-items: center; font-size: 14px; }
+.funnel-bar { height: 10px; background: var(--green-100); border-radius: 99px; overflow: hidden; }
+.funnel-bar i { display: block; height: 100%; background: var(--green-500); border-radius: 99px; }
+
+/* ---------- pills ---------- */
+.pill { display: inline-block; font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 99px; background: var(--green-100); color: var(--green-800); white-space: nowrap; }
+.pill.lead { background: var(--info-bg); color: var(--info); }
+.pill.contacted { background: #ece6fb; color: #5a3ea8; }
+.pill.estimate { background: var(--warn-bg); color: var(--warn); }
+.pill.scheduled { background: var(--green-100); color: var(--green-800); }
+.pill.in_progress { background: #d9f0ec; color: #1b6b5e; }
+.pill.completed { background: #1d4a1f; color: #fff; }
+.pill.lost, .pill.void, .pill.canceled { background: #ececec; color: #666; }
+.pill.draft { background: #ececec; color: #444; }
+.pill.sent { background: var(--info-bg); color: var(--info); }
+.pill.paid { background: var(--green-100); color: var(--green-800); }
+.pill.overdue { background: var(--danger-bg); color: var(--danger); }
+.pill.role-admin { background: var(--green-900); color: #fff; }
+.pill.role-employee { background: var(--green-100); color: var(--green-800); }
+
+/* ---------- pipeline board ---------- */
+.board { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(250px, 1fr); gap: 12px; overflow-x: auto; padding-bottom: 8px; align-items: start; }
+.column { background: #e9eee5; border-radius: var(--radius); padding: 10px; min-height: 200px; }
+.column.drag-over { outline: 2px dashed var(--green-500); background: var(--green-50); }
+.column-head { display: flex; justify-content: space-between; align-items: baseline; padding: 2px 4px 10px; }
+.column-head b { font-size: 14px; }
+.column-head span { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.deal { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 10px 11px; margin-bottom: 8px; cursor: pointer; box-shadow: var(--shadow); }
+.deal:hover { border-color: var(--green-500); }
+.deal.dragging { opacity: .5; }
+.deal b { display: block; }
+.deal .meta { font-size: 13px; color: var(--muted); margin-top: 3px; }
+.deal .row { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; gap: 6px; }
+.deal .value { font-weight: 700; color: var(--green-900); font-variant-numeric: tabular-nums; }
+.deal select { display: none; }
+
+/* ---------- tables ---------- */
+.table-wrap { overflow-x: auto; }
+table.data { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.data th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); padding: 10px 14px; border-bottom: 1px solid var(--border); background: var(--green-50); white-space: nowrap; }
+table.data td { padding: 11px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+table.data tr.click { cursor: pointer; }
+table.data tr.click:hover td { background: var(--green-50); }
+table.data .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.toolbar input[type=search] { max-width: 320px; }
+.toolbar select { width: auto; }
+.tabs { display: inline-flex; background: #e9eee5; padding: 3px; border-radius: 9px; gap: 2px; flex-wrap: wrap; }
+.tabs button { border: 0; background: transparent; font: 600 13px inherit; font-family: inherit; padding: 7px 12px; border-radius: 7px; cursor: pointer; color: var(--muted); }
+.tabs button.on { background: #fff; color: var(--text); box-shadow: var(--shadow); }
+
+/* ---------- schedule ---------- */
+.week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; }
+.day { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); min-height: 220px; display: flex; flex-direction: column; }
+.day.today { border-color: var(--green-500); box-shadow: 0 0 0 1px var(--green-500); }
+.day-head { padding: 8px 10px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; }
+.day-head b { font-size: 13px; }
+.day-head .date { font-size: 20px; font-weight: 800; color: var(--green-900); line-height: 1; }
+.day-head button { border: 0; background: transparent; color: var(--green-600); font-size: 20px; line-height: 1; cursor: pointer; padding: 2px 6px; border-radius: 6px; }
+.day-head button:hover { background: var(--green-50); }
+.day-body { padding: 6px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.job { border-left: 4px solid var(--green-500); background: var(--green-50); border-radius: 6px; padding: 7px 8px; font-size: 13px; cursor: pointer; }
+.job:hover { background: var(--green-100); }
+.job b { display: block; overflow-wrap: anywhere; }
+.job .t { font-weight: 700; color: var(--green-900); font-variant-numeric: tabular-nums; }
+.job.completed { border-left-color: var(--green-900); opacity: .75; }
+.job.canceled { border-left-color: #aaa; background: #f2f2f2; text-decoration: line-through; opacity: .7; }
+.week-nav { display: flex; align-items: center; gap: 6px; }
+.week-nav b { min-width: 180px; text-align: center; }
+
+/* ---------- modal ---------- */
+.overlay { position: fixed; inset: 0; background: rgba(15, 30, 15, .45); display: flex; justify-content: center; align-items: flex-start; padding: 40px 16px; overflow-y: auto; z-index: 50; }
+.modal { background: var(--surface); border-radius: 14px; width: 100%; max-width: 640px; box-shadow: 0 20px 50px rgba(0,0,0,.2); }
+.modal.wide { max-width: 880px; }
+.modal-head { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border-bottom: 1px solid var(--border); gap: 10px; }
+.modal-body { padding: 18px 20px; }
+.modal-foot { display: flex; justify-content: flex-end; gap: 8px; padding: 14px 20px; border-top: 1px solid var(--border); flex-wrap: wrap; }
+.modal-foot .left { margin-right: auto; }
+.x { border: 0; background: transparent; font-size: 24px; line-height: 1; cursor: pointer; color: var(--muted); padding: 4px 8px; border-radius: 6px; }
+.x:hover { background: var(--green-50); }
+
+.detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 20px; margin-bottom: 18px; }
+.detail-grid .k { font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); font-weight: 700; }
+.detail-grid .v { overflow-wrap: anywhere; }
+.detail-grid .full { grid-column: span 2; }
+.section { margin-top: 20px; }
+.section-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; gap: 8px; }
+.mini { border: 1px solid var(--border); border-radius: 8px; padding: 9px 12px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; gap: 10px; cursor: pointer; }
+.mini:hover { background: var(--green-50); }
+.note { border-left: 3px solid var(--green-100); padding: 4px 0 4px 10px; margin-bottom: 10px; }
+.note .by { font-size: 12px; color: var(--muted); }
+.note .body { white-space: pre-wrap; overflow-wrap: anywhere; }
+.quick { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+
+/* ---------- invoice editor ---------- */
+.items { width: 100%; border-collapse: collapse; }
+.items th { font-size: 12px; text-transform: uppercase; color: var(--muted); text-align: left; padding: 4px 6px; }
+.items td { padding: 4px 6px; vertical-align: top; }
+.items td.amt { text-align: right; padding-top: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.items input { padding: 8px 9px; }
+.totals { margin-left: auto; width: 260px; margin-top: 10px; font-variant-numeric: tabular-nums; }
+.totals div { display: flex; justify-content: space-between; padding: 4px 0; }
+.totals .grand { border-top: 2px solid var(--green-900); font-weight: 800; font-size: 18px; color: var(--green-900); padding-top: 8px; margin-top: 4px; }
+.presets { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 4px; }
+.presets button { font-size: 12px; }
+.invoice-frame { border: 1px solid var(--border); border-radius: 10px; padding: 20px; background: #fff; }
+
+/* ---------- toast ---------- */
+#toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--green-900); color: #fff; padding: 11px 18px; border-radius: 9px; font-weight: 600; opacity: 0; pointer-events: none; transition: .2s; z-index: 100; max-width: calc(100% - 32px); }
+#toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+#toast.err { background: var(--danger); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 1100px) {
+  .week { grid-template-columns: 1fr; }
+  .day { min-height: 0; }
+  .day-body:empty::after { content: "No jobs"; color: var(--muted); font-size: 13px; padding: 4px; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+  .dash-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 760px) {
+  .shell { grid-template-columns: 1fr; }
+  .sidebar { display: none; }
+  .topbar { display: flex; align-items: center; gap: 10px; background: var(--green-900); color: #fff; padding: 10px 16px; position: sticky; top: 0; z-index: 20; }
+  .topbar img { width: 38px; height: 38px; background: #fff; border-radius: 50%; padding: 2px; object-fit: contain; }
+  .topbar b { flex: 1; }
+  .topbar .btn { background: transparent; color: #fff; border-color: rgba(255,255,255,.25); min-height: 34px; padding: 6px 10px; }
+  .mobile-nav { display: flex; position: fixed; bottom: 0; left: 0; right: 0; background: #fff; border-top: 1px solid var(--border); z-index: 20; overflow-x: auto; }
+  .mobile-nav a { flex: 1 0 auto; min-width: 64px; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 6px 10px; font-size: 11px; font-weight: 600; color: var(--muted); text-decoration: none; }
+  .mobile-nav a svg { width: 20px; height: 20px; }
+  .mobile-nav a.active { color: var(--green-600); }
+  .main { padding: 16px 16px 90px; }
+  h1 { font-size: 21px; }
+  .grid2, .grid3, .detail-grid { grid-template-columns: 1fr; }
+  .span2, .detail-grid .full { grid-column: auto; }
+  .board { grid-auto-flow: row; grid-auto-columns: auto; grid-template-columns: 1fr; }
+  .column { min-height: 0; }
+  .deal select { display: block; margin-top: 8px; padding: 6px 8px; font-size: 13px; }
+  .overlay { padding: 0; }
+  .modal { border-radius: 0; min-height: 100vh; }
+  .toolbar input[type=search] { max-width: none; }
+  .hide-sm { display: none; }
+  .totals { width: 100%; }
+  .items thead { display: none; }
+  .items tr { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: 4px; padding: 8px 0; border-bottom: 1px solid var(--border); }
+  .items td:first-child { grid-column: 1 / -1; }
+  .stat .v { font-size: 22px; }
+}
+
+@media print {
+  .sidebar, .topbar, .mobile-nav, .page-head .actions, .toolbar { display: none !important; }
+  .shell { display: block; }
+}
+
+.demo-bar { background: #fff1d6; color: #5c3d00; font-size: 13px; padding: 7px 16px; display: flex; gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap; text-align: center; }
+.sidebar { height: calc(100vh - 34px); }
+.demo-bar button { font: 600 12px inherit; font-family: inherit; border: 1px solid #e0c48a; background: #fff; border-radius: 6px; padding: 4px 10px; cursor: pointer; color: #5c3d00; }
+</style>
+<div class="demo-bar">Demo with sample data. Anything you change stays in this browser only. <button type="button" onclick="yardBrosDemoReset()">Reset sample data</button></div>
+<div id="app"></div>
+<div id="modal-root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>window.YB_LOGO = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgNDAwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IllhcmQgQnJvcyBsb2dvIj4KICA8ZGVmcz4KICAgIDxjbGlwUGF0aCBpZD0icmluZyI+PGNpcmNsZSBjeD0iMjAwIiBjeT0iMTcwIiByPSIxMzgiLz48L2NsaXBQYXRoPgogIDwvZGVmcz4KICA8Y2lyY2xlIGN4PSIyMDAiIGN5PSIxNzAiIHI9IjE1MCIgZmlsbD0iI2ZmZiIvPgogIDxwYXRoIGQ9Ik02MiAyMjIgQTE0MiAxNDIgMCAxIDEgMzM4IDIyMiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMWQ0YTFmIiBzdHJva2Utd2lkdGg9IjEwIi8+CiAgPHBhdGggZD0iTTgwIDIyNiBBMTI0IDEyNCAwIDEgMSAzMjAgMjI2IiBmaWxsPSJub25lIiBzdHJva2U9IiM1ZmE4MmUiIHN0cm9rZS13aWR0aD0iNSIvPgogIDxnIGNsaXAtcGF0aD0idXJsKCNyaW5nKSIgZmlsbD0iIzFkNGExZiI+CiAgICA8IS0tIGxlZnQgYnJvIC0tPgogICAgPHBhdGggZD0iTTEzNCA3NiBxMjItMTIgNDQgMCBsMiA4IGg4IHY2IGgtNTYgeiIvPgogICAgPGNpcmNsZSBjeD0iMTU3IiBjeT0iOTgiIHI9IjIwIi8+CiAgICA8cGF0aCBkPSJNMTE4IDE0MCBxNC0yMiAyNC0yNCBoMzAgcTIwIDIgMjQgMjQgbDQgMTAwIGgtOTAgeiIvPgogICAgPCEtLSByaWdodCBicm8gLS0+CiAgICA8cGF0aCBkPSJNMjE0IDEwNCBxMTgtMTAgMzYgMCBsMiA3IGg3IHY1IGgtNDcgeiIvPgogICAgPGNpcmNsZSBjeD0iMjMyIiBjeT0iMTIyIiByPSIxNyIvPgogICAgPHBhdGggZD0iTTIwMiAxNTggcTQtMTggMjAtMTkgaDIyIHExNiAxIDIwIDE5IGw0IDgyIGgtNzAgeiIvPgogIDwvZz4KICA8ZyBmaWxsPSIjNWZhODJlIj4KICAgIDxwYXRoIGQ9Ik05MCAyMzIgbDEwLTM0IDQgMzAgOC00MCA2IDM4IDEwLTMwIDIgMzAgMTItMzYgNCAzNCAxMC0yNiA0IDI4IDE0LTM4IDIgMzYgMTAtMzAgNiAzMiAxMC00MCA0IDM2IDEyLTMwIDIgMzAgMTAtMzQgNiAzMiA4LTI4IDQgMjggMTQtMzYgMCAzNiAxMC0yNCA0IDIyIHoiLz4KICA8L2c+CiAgPHRleHQgeD0iMjAwIiB5PSIyOTgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCBCbGFjaywgQXJpYWwsIEhlbHZldGljYSwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSI5NiIgZmlsbD0iIzFkNGExZiIgbGV0dGVyLXNwYWNpbmc9IjIiPllBUkQ8L3RleHQ+CiAgPHJlY3QgeD0iNzAiIHk9IjMxOCIgd2lkdGg9IjU2IiBoZWlnaHQ9IjUiIGZpbGw9IiM1ZmE4MmUiLz48cmVjdCB4PSI3OCIgeT0iMzMwIiB3aWR0aD0iNDgiIGhlaWdodD0iNSIgZmlsbD0iIzVmYTgyZSIvPgogIDxyZWN0IHg9IjI3NCIgeT0iMzE4IiB3aWR0aD0iNTYiIGhlaWdodD0iNSIgZmlsbD0iIzVmYTgyZSIvPjxyZWN0IHg9IjI3NCIgeT0iMzMwIiB3aWR0aD0iNDgiIGhlaWdodD0iNSIgZmlsbD0iIzVmYTgyZSIvPgogIDx0ZXh0IHg9IjIwMCIgeT0iMzQ2IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwgQmxhY2ssIEFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtd2VpZ2h0PSI5MDAiIGZvbnQtc2l6ZT0iNDYiIGZpbGw9IiM1ZmE4MmUiIGxldHRlci1zcGFjaW5nPSI2Ij5CUk9TPC90ZXh0PgogIDxwYXRoIGQ9Ik0xODAgMzkyIGw4LTMwIDYgMjIgNi0zMCA2IDMwIDYtMjIgOCAzMCB6IiBmaWxsPSIjNWZhODJlIi8+Cjwvc3ZnPgo=';</script>
+<script>'use strict';
+/* In-browser stand-in for server.js, used only by the web demo build.
+   It answers the same /api routes from data kept in this browser. */
+(function () {
+  const KEY = 'yardbros-demo-v1';
+  const pad = (n) => String(n).padStart(2, '0');
+  const iso = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const today = () => iso(new Date());
+  const plusDays = (n) => { const d = new Date(); d.setDate(d.getDate() + n); return iso(d); };
+  const stamp = (minsAgo = 0) => new Date(Date.now() - minsAgo * 60e3).toISOString().slice(0, 19).replace('T', ' ');
+  const round2 = (n) => Math.round(n * 100) / 100;
+  const STAGES = ['lead', 'contacted', 'estimate', 'scheduled', 'in_progress', 'completed', 'lost'];
+  const LABEL = { lead: 'New Lead', contacted: 'Contacted', estimate: 'Estimate Sent', scheduled: 'Scheduled', in_progress: 'In Progress', completed: 'Completed', lost: 'Lost' };
+
+  function seed() {
+    const d = {
+      seq: { users: 3, customers: 0, jobs: 0, notes: 0, invoices: 0 },
+      session: 1,
+      users: [
+        { id: 1, name: 'Owner', email: 'owner@yardbros.demo', password: 'demo1234', phone: '', role: 'admin', active: true, created_at: stamp(90000) },
+        { id: 2, name: 'Jake Turner', email: 'jake@yardbros.demo', password: 'demo1234', phone: '555-410-2231', role: 'employee', active: true, created_at: stamp(80000) },
+        { id: 3, name: 'Marcus Lee', email: 'marcus@yardbros.demo', password: 'demo1234', phone: '555-410-8890', role: 'employee', active: true, created_at: stamp(70000) },
+      ],
+      customers: [], jobs: [], notes: [], invoices: [],
+      settings: {
+        company_name: 'Yard Bros Landscaping', company_phone: '(555) 410-0000', company_email: 'office@yardbros.demo',
+        company_address: '120 Main St\nSpringfield', payment_instructions: 'Payment accepted by cash, check, or card. Please make checks payable to Yard Bros.',
+        default_tax_rate: '0', invoice_terms_days: '14',
+      },
+    };
+    const C = (o) => { const id = ++d.seq.customers; d.customers.push({ id, phone: '', email: '', address: '', city: 'Springfield', zip: '62704', preferred_contact: 'phone', source: '', project_type: '', description: '', property_size: '', estimated_value: 0, gate_code: '', stage: 'lead', assigned_to: null, created_by: 1, created_at: stamp(o.age || 600), updated_at: stamp(o.age || 600), ...o }); delete d.customers[d.customers.length - 1].age; return id; };
+    const J = (o) => { const id = ++d.seq.jobs; d.jobs.push({ id, start_time: '08:00', duration_hours: 2, assigned_to: 2, status: 'scheduled', notes: '', created_by: 1, created_at: stamp(300), ...o }); return id; };
+    const N = (customer_id, body, mins, user_id = 1) => d.notes.push({ id: ++d.seq.notes, customer_id, user_id, body, created_at: stamp(mins) });
+    const INV = (o, items) => { const id = ++d.seq.invoices; d.invoices.push({ id, number: `YB-${1000 + id}`, job_id: null, tax_rate: 0, notes: '', public_token: `demo${id}`, sent_at: null, paid_at: null, created_by: 1, created_at: stamp(500), items, ...o }); };
+
+    const sarah = C({ name: 'Sarah Miller', phone: '555-201-3344', email: 'sarah.miller@example.com', address: '14 Oak St', project_type: 'Hardscaping / Patio', description: 'Paver patio, about 12 x 16 ft, off the back door. Wants a fire pit ring in the corner.', property_size: '1/4 acre', estimated_value: 4800, source: 'Referral', stage: 'scheduled', assigned_to: 2, age: 9000 });
+    const dave = C({ name: 'Dave Robinson', phone: '555-318-7720', email: 'drobinson@example.com', address: '802 Maple Ave', project_type: 'Lawn Mowing / Maintenance', description: 'Weekly mow, edge and blow through the season. Dog in back yard, keep the gate closed.', gate_code: '4417', property_size: '1/3 acre', estimated_value: 1800, source: 'Google', stage: 'in_progress', assigned_to: 3, age: 20000 });
+    const linda = C({ name: 'Linda Park', phone: '555-662-1198', email: 'lpark@example.com', address: '33 Birch Ct', project_type: 'Mulch & Bed Cleanup', description: 'Front and side beds. Weed, edge, 6 yards of brown mulch.', estimated_value: 950, source: 'Facebook', stage: 'estimate', assigned_to: 2, age: 4000 });
+    const tom = C({ name: 'Tom & Erin Walsh', phone: '555-904-5512', email: 'walshfamily@example.com', address: '5 Ridge Rd', project_type: 'Retaining Wall', description: 'Wall along the driveway slope, roughly 40 ft long and 3 ft high. Wants a quote on block vs. natural stone.', property_size: '1/2 acre', estimated_value: 9500, source: 'Yard sign', stage: 'contacted', assigned_to: 1, age: 2500 });
+    const greg = C({ name: 'Greg Alvarez', phone: '555-777-0021', address: '219 Elm St', project_type: 'Sod Installation', description: 'Back yard re-sod after a pool removal, about 1,800 sq ft.', estimated_value: 3200, source: 'Nextdoor', stage: 'lead', age: 180 });
+    const amy = C({ name: 'Amy Chen', phone: '555-240-6684', email: 'amy.chen@example.com', address: '71 Lakeview Dr', project_type: 'Spring Cleanup', description: 'Full spring cleanup with leaves, beds and first mow.', estimated_value: 400, source: 'Instagram', stage: 'lead', age: 45 });
+    const bob = C({ name: 'Bob Henderson', phone: '555-133-9087', email: 'bob.h@example.com', address: '9 Cedar Ln', project_type: 'Tree & Shrub Trimming', description: 'Trim 12 boxwoods and 2 ornamental maples.', estimated_value: 650, source: 'Repeat customer', stage: 'completed', assigned_to: 3, age: 30000 });
+    const kim = C({ name: 'Kim Foster', phone: '555-508-3321', address: '400 Pine St', project_type: 'Irrigation / Sprinklers', description: 'New 4-zone sprinkler system.', estimated_value: 3800, source: 'Google', stage: 'lost', age: 40000 });
+
+    const j1 = J({ customer_id: sarah, title: 'Patio install, day 1', date: plusDays(2), start_time: '08:00', duration_hours: 8, assigned_to: 2, notes: 'Bring plate compactor and 3 pallets of pavers.' });
+    J({ customer_id: sarah, title: 'Patio install, day 2', date: plusDays(3), start_time: '08:00', duration_hours: 6, assigned_to: 2 });
+    for (let w = 0; w < 3; w++) J({ customer_id: dave, title: 'Weekly mow', date: plusDays(w * 7), start_time: '09:30', duration_hours: 1, assigned_to: 3 });
+    const done = J({ customer_id: dave, title: 'Weekly mow', date: plusDays(-7), start_time: '09:30', duration_hours: 1, assigned_to: 3, status: 'completed' });
+    J({ customer_id: linda, title: 'Site walk and measure', date: today(), start_time: '13:00', duration_hours: 1, assigned_to: 1 });
+    const bobJob = J({ customer_id: bob, title: 'Shrub trimming', date: plusDays(-5), start_time: '10:00', duration_hours: 4, assigned_to: 3, status: 'completed' });
+    void j1;
+
+    N(sarah, 'Moved from New Lead to Scheduled', 8000);
+    N(sarah, 'Customer picked the "Charcoal blend" pavers. Deposit received.', 7000, 2);
+    N(dave, 'Season contract signed: 26 mows.', 19000);
+    N(linda, 'Sent estimate for $950 by email.', 3000, 2);
+    N(tom, 'Left voicemail. Called back, wants someone out next week.', 2000);
+    N(greg, 'Came in through Nextdoor post.', 180);
+    N(kim, 'Went with another company on price.', 39000);
+
+    INV({ customer_id: bob, job_id: bobJob, issue_date: plusDays(-5), due_date: plusDays(9), status: 'paid', sent_at: stamp(7000), paid_at: new Date().toISOString(), notes: 'Thanks Bob, see you in the fall!' },
+      [{ description: 'Boxwood trimming', quantity: 12, unit_price: 25 }, { description: 'Ornamental maple pruning', quantity: 2, unit_price: 90 }, { description: 'Debris haul-away', quantity: 1, unit_price: 75 }]);
+    INV({ customer_id: dave, job_id: done, issue_date: plusDays(-20), due_date: plusDays(-6), status: 'sent', sent_at: stamp(28000) },
+      [{ description: 'Weekly mow, edge and blow', quantity: 4, unit_price: 45 }]);
+    INV({ customer_id: linda, issue_date: today(), due_date: plusDays(14), status: 'draft' },
+      [{ description: 'Bed cleanup & weeding', quantity: 1, unit_price: 220 }, { description: 'Brown mulch installed (per yard)', quantity: 6, unit_price: 85 }, { description: 'Bed edging', quantity: 1, unit_price: 120 }]);
+    return d;
+  }
+
+  let db;
+  try { db = JSON.parse(localStorage.getItem(KEY)); } catch { db = null; }
+  if (!db) db = seed();
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch { /* demo only */ } };
+  window.yardBrosDemoReset = () => { try { localStorage.removeItem(KEY); } catch { /* ignore */ } location.hash = ''; location.reload(); };
+
+  class E extends Error { constructor(s, m) { super(m); this.status = s; } }
+  const bad = (m) => new E(400, m);
+  const str = (v, max = 500) => (v == null ? '' : String(v).trim().slice(0, max));
+  const isDate = (v) => /^\d{4}-\d{2}-\d{2}$/.test(v || '');
+  const validEmail = (e) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
+  const pub = (u) => u && { id: u.id, name: u.name, email: u.email, phone: u.phone, role: u.role, active: !!u.active, created_at: u.created_at };
+  const user = (id) => db.users.find((u) => u.id === Number(id));
+  const me = () => { const u = user(db.session); return u && u.active ? u : null; };
+  const cust = (id) => db.customers.find((c) => c.id === Number(id));
+  const note = (customer_id, body) => db.notes.push({ id: ++db.seq.notes, customer_id, user_id: me().id, body, created_at: stamp() });
+  const userIdOrNull = (v) => { if (v === '' || v == null) return null; if (!user(v)) throw bad('Assigned team member not found'); return Number(v); };
+
+  function custView(c) {
+    const next = db.jobs.filter((j) => j.customer_id === c.id && j.status === 'scheduled' && j.date >= today())
+      .map((j) => `${j.date} ${j.start_time}`).sort()[0] || null;
+    return { ...c, assigned_name: user(c.assigned_to)?.name || null, next_job: next };
+  }
+  function jobView(j) {
+    const c = cust(j.customer_id);
+    return { ...j, assigned_name: user(j.assigned_to)?.name || null, customer_name: c.name, customer_phone: c.phone, customer_email: c.email,
+      customer_address: c.address, customer_city: c.city, customer_zip: c.zip, customer_gate_code: c.gate_code, project_type: c.project_type,
+      project_description: c.description, customer_stage: c.stage };
+  }
+  function totals(items, rate) {
+    const subtotal = round2(items.reduce((s, i) => s + i.quantity * i.unit_price, 0));
+    const tax = round2(subtotal * (rate / 100));
+    return { subtotal, tax, total: round2(subtotal + tax) };
+  }
+  function invView(i) {
+    const c = cust(i.customer_id); const j = db.jobs.find((x) => x.id === i.job_id);
+    const v = { ...i, items: i.items.map((x, n) => ({ ...x, id: n + 1 })), customer_name: c.name, customer_email: c.email, customer_phone: c.phone,
+      customer_address: c.address, customer_city: c.city, customer_zip: c.zip, job_title: j?.title || null, job_date: j?.date || null };
+    Object.assign(v, totals(i.items, i.tax_rate));
+    v.overdue = i.status === 'sent' && i.due_date < today();
+    return v;
+  }
+
+  const CF = {
+    name: (v) => { const s = str(v, 120); if (!s) throw bad('Customer name is required'); return s; },
+    phone: (v) => str(v, 40), email: (v) => str(v, 160), address: (v) => str(v, 200), city: (v) => str(v, 80), zip: (v) => str(v, 20),
+    preferred_contact: (v) => (['phone', 'text', 'email'].includes(v) ? v : 'phone'), source: (v) => str(v, 80), project_type: (v) => str(v, 80),
+    description: (v) => str(v, 4000), property_size: (v) => str(v, 80),
+    estimated_value: (v) => { const n = Number(v); return Number.isFinite(n) && n >= 0 ? round2(n) : 0; },
+    gate_code: (v) => str(v, 60), stage: (v) => { if (!STAGES.includes(v)) throw bad('Invalid pipeline stage'); return v; }, assigned_to: userIdOrNull,
+  };
+  const JF = {
+    customer_id: (v) => { if (!cust(v)) throw bad('Customer not found'); return Number(v); },
+    title: (v) => { const s = str(v, 160); if (!s) throw bad('Job title is required'); return s; },
+    date: (v) => { if (!isDate(v)) throw bad('A valid date is required'); return v; },
+    start_time: (v) => { if (!/^\d{2}:\d{2}$/.test(v || '')) throw bad('A valid start time is required'); return v; },
+    duration_hours: (v) => { const n = Number(v); if (!Number.isFinite(n) || n <= 0 || n > 24) throw bad('Duration must be between 0 and 24 hours'); return n; },
+    assigned_to: userIdOrNull,
+    status: (v) => { if (!['scheduled', 'completed', 'canceled'].includes(v)) throw bad('Invalid job status'); return v; },
+    notes: (v) => str(v, 4000),
+  };
+  function pick(b, F, required) {
+    const o = {};
+    for (const [k, fn] of Object.entries(F)) {
+      if (b[k] === undefined) { if (required.includes(k)) o[k] = fn(undefined); continue; }
+      o[k] = fn(b[k]);
+    }
+    return o;
+  }
+  function items(list) {
+    if (!Array.isArray(list)) throw bad('Line items are required');
+    const out = list.map((it) => ({ description: str(it.description, 300), quantity: Number(it.quantity), unit_price: Number(it.unit_price) })).filter((it) => it.description);
+    if (!out.length) throw bad('Add at least one line item');
+    for (const it of out) {
+      if (!Number.isFinite(it.quantity) || it.quantity <= 0) throw bad(`Quantity for "${it.description}" must be more than 0`);
+      if (!Number.isFinite(it.unit_price) || it.unit_price < 0) throw bad(`Price for "${it.description}" must be 0 or more`);
+      it.unit_price = round2(it.unit_price);
+    }
+    return out;
+  }
+
+  /* ---- invoice page the customer sees (same layout as the server's /i/ page) ---- */
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const money = (n) => `$${Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  const fmtDate = (s) => { const [y, m, d] = String(s).split('-').map(Number); return new Date(y, m - 1, d).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }); };
+  function invoiceDoc(inv) {
+    const s = db.settings;
+    const td = 'padding:10px 8px;border-bottom:1px solid #e3e8df';
+    const rows = inv.items.map((it) => `<tr><td style="${td}">${esc(it.description)}</td><td style="${td};text-align:right">${it.quantity}</td><td style="${td};text-align:right">${money(it.unit_price)}</td><td style="${td};text-align:right">${money(it.quantity * it.unit_price)}</td></tr>`).join('');
+    const pill = (bg, fg, t) => `<span style="background:${bg};color:${fg};padding:4px 10px;border-radius:99px;font-weight:700">${t}</span>`;
+    const status = inv.status === 'paid' ? pill('#e3f2d6', '#2f6b12', 'PAID') : inv.status === 'void' ? pill('#eee', '#666', 'VOID') : inv.overdue ? pill('#fde4e1', '#a5281b', 'OVERDUE') : '';
+    const k = 'color:#5b6b5b';
+    return `<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Invoice ${esc(inv.number)}</title>
+<style>body{margin:0;background:#f4f6f1;padding:20px 14px;font-family:Arial,Helvetica,sans-serif;color:#1c2a1c}.sheet{background:#fff;border-radius:12px;padding:28px 22px;max-width:820px;margin:0 auto;box-shadow:0 2px 12px rgba(0,0,0,.06)}table{width:100%;border-collapse:collapse}</style></head><body><div class="sheet">
+<table><tr><td style="vertical-align:top"><img src="${window.YB_LOGO}" alt="" style="width:110px;height:110px;object-fit:contain">
+<div style="font-size:20px;font-weight:800;color:#1d4a1f;margin-top:6px">${esc(s.company_name)}</div>
+<div style="${k};font-size:14px;line-height:1.5;white-space:pre-line">${esc([s.company_address, s.company_phone, s.company_email].filter(Boolean).join('\n'))}</div></td>
+<td style="vertical-align:top;text-align:right"><div style="font-size:30px;font-weight:800;color:#1d4a1f;letter-spacing:1px">INVOICE</div><div style="font-size:15px;margin-top:4px">${esc(inv.number)}</div><div style="margin-top:8px">${status}</div></td></tr></table>
+<table style="margin-top:24px;font-size:14px"><tr><td style="vertical-align:top"><div style="${k};text-transform:uppercase;font-size:12px;letter-spacing:.06em">Bill to</div>
+<div style="font-weight:700;font-size:16px;margin-top:4px">${esc(inv.customer_name)}</div><div style="color:#3d4d3d;line-height:1.5">${esc(inv.customer_address)}${inv.customer_city ? `<br>${esc(inv.customer_city)} ${esc(inv.customer_zip)}` : ''}${inv.customer_phone ? `<br>${esc(inv.customer_phone)}` : ''}${inv.customer_email ? `<br>${esc(inv.customer_email)}` : ''}</div></td>
+<td style="vertical-align:top;text-align:right;line-height:1.7"><div><span style="${k}">Invoice date:</span> ${fmtDate(inv.issue_date)}</div><div><span style="${k}">Due date:</span> <b>${fmtDate(inv.due_date)}</b></div>${inv.job_title ? `<div><span style="${k}">Job:</span> ${esc(inv.job_title)}</div>` : ''}</td></tr></table>
+<table style="margin-top:24px;font-size:14px"><thead><tr style="background:#1d4a1f;color:#fff"><th style="padding:10px 8px;text-align:left">Description</th><th style="padding:10px 8px;text-align:right">Qty</th><th style="padding:10px 8px;text-align:right">Rate</th><th style="padding:10px 8px;text-align:right">Amount</th></tr></thead><tbody>${rows}</tbody></table>
+<table style="width:auto;margin-left:auto;margin-top:12px;font-size:15px"><tr><td style="padding:4px 16px;${k}">Subtotal</td><td style="padding:4px 8px;text-align:right">${money(inv.subtotal)}</td></tr>
+${inv.tax_rate ? `<tr><td style="padding:4px 16px;${k}">Tax (${inv.tax_rate}%)</td><td style="padding:4px 8px;text-align:right">${money(inv.tax)}</td></tr>` : ''}
+<tr><td style="padding:8px 16px;font-weight:800;border-top:2px solid #1d4a1f">Total due</td><td style="padding:8px;text-align:right;font-weight:800;font-size:20px;border-top:2px solid #1d4a1f;color:#1d4a1f">${inv.status === 'paid' ? money(0) : money(inv.total)}</td></tr></table>
+${inv.notes ? `<div style="margin-top:24px;font-size:14px"><div style="${k};text-transform:uppercase;font-size:12px;letter-spacing:.06em">Notes</div><div style="white-space:pre-wrap;margin-top:4px">${esc(inv.notes)}</div></div>` : ''}
+${s.payment_instructions ? `<div style="margin-top:18px;font-size:14px;background:#f2f7ee;border-radius:8px;padding:12px 14px"><b>How to pay</b><div style="white-space:pre-wrap;margin-top:4px">${esc(s.payment_instructions)}</div></div>` : ''}
+<p style="text-align:center;${k};font-size:13px;margin-top:28px">Thank you for your business!</p></div></body></html>`;
+  }
+
+  /* ---- routes ---- */
+  function handle(method, path, query, b) {
+    const seg = path.split('/').filter(Boolean).slice(1); // drop "api"
+    const [r, id, sub] = seg;
+    const M = (m, rr, hasId) => method === m && r === rr && (hasId === undefined || !!id === hasId);
+
+    if (M('GET', 'setup-status')) return { needsSetup: false };
+    if (M('POST', 'login')) {
+      const u = db.users.find((x) => x.email.toLowerCase() === str(b.email).toLowerCase());
+      if (!u || u.password !== String(b.password || '')) throw new E(401, 'Wrong email or password');
+      if (!u.active) throw new E(403, 'This account has been deactivated. Ask an admin.');
+      db.session = u.id; return { user: pub(u) };
+    }
+    if (M('POST', 'logout')) { db.session = null; return { ok: true }; }
+    const u = me();
+    if (!u) throw new E(401, 'Please sign in');
+    const admin = () => { if (u.role !== 'admin') throw new E(403, 'Admins only'); };
+
+    if (r === 'me') {
+      if (method === 'GET') return { user: pub(u) };
+      if (String(b.current || '') !== u.password) throw bad('Current password is incorrect');
+      if (String(b.password || '').length < 8) throw bad('New password must be at least 8 characters');
+      u.password = String(b.password); return { ok: true };
+    }
+
+    if (M('GET', 'users')) return { users: [...db.users].sort((a, c) => (c.active - a.active) || a.name.localeCompare(c.name)).map(pub) };
+    if (M('POST', 'users')) {
+      admin();
+      const email = str(b.email, 160).toLowerCase();
+      if (!str(b.name)) throw bad('Name is required');
+      if (!validEmail(email)) throw bad('A valid email is required');
+      if (String(b.password || '').length < 8) throw bad('Temporary password must be at least 8 characters');
+      if (db.users.some((x) => x.email === email)) throw bad('Someone already uses that email');
+      const nu = { id: ++db.seq.users, name: str(b.name, 120), email, phone: str(b.phone, 40), password: String(b.password), role: b.role === 'admin' ? 'admin' : 'employee', active: true, created_at: stamp() };
+      db.users.push(nu); return { user: pub(nu) };
+    }
+    if (M('PATCH', 'users', true)) {
+      admin();
+      const t = user(id); if (!t) throw new E(404, 'Team member not found');
+      const up = {};
+      if (b.name !== undefined) { up.name = str(b.name, 120); if (!up.name) throw bad('Name is required'); }
+      if (b.phone !== undefined) up.phone = str(b.phone, 40);
+      if (b.email !== undefined) { up.email = str(b.email, 160).toLowerCase(); if (!validEmail(up.email)) throw bad('A valid email is required'); if (db.users.some((x) => x.email === up.email && x.id !== t.id)) throw bad('Someone already uses that email'); }
+      if (b.role !== undefined) { if (!['admin', 'employee'].includes(b.role)) throw bad('Invalid role'); up.role = b.role; }
+      if (b.active !== undefined) up.active = !!b.active;
+      if (t.id === u.id && (up.active === false || up.role === 'employee')) throw bad('You cannot deactivate or demote your own account. Ask another admin.');
+      const admins = db.users.filter((x) => x.role === 'admin' && x.active).length;
+      if (t.role === 'admin' && t.active && ((up.role && up.role !== 'admin') || up.active === false) && admins <= 1) throw bad('There must always be at least one active admin');
+      if (b.password) { if (String(b.password).length < 8) throw bad('Password must be at least 8 characters'); up.password = String(b.password); }
+      Object.assign(t, up); return { user: pub(t) };
+    }
+
+    if (r === 'customers') {
+      if (method === 'GET' && !id) {
+        const q = str(query.get('q'), 100).toLowerCase();
+        const list = db.customers.filter((c) => !q || ['name', 'phone', 'email', 'address', 'city', 'project_type'].some((k) => String(c[k]).toLowerCase().includes(q)));
+        return { customers: list.sort((a, c) => c.updated_at.localeCompare(a.updated_at)).map(custView), stages: STAGES };
+      }
+      if (method === 'POST' && !id) {
+        const o = pick(b, CF, ['name']);
+        const now = stamp();
+        const c = { id: ++db.seq.customers, ...Object.fromEntries(Object.keys(CF).map((k) => [k, ''])), estimated_value: 0, stage: 'lead', assigned_to: null, preferred_contact: 'phone', ...o, created_by: u.id, created_at: now, updated_at: now };
+        db.customers.push(c); return { customer: custView(c) };
+      }
+      const c = cust(id); if (!c) throw new E(404, 'Customer not found');
+      if (sub === 'notes') { const body = str(b.body, 4000); if (!body) throw bad('Note cannot be empty'); note(c.id, body); c.updated_at = stamp(); return { ok: true }; }
+      if (method === 'GET') {
+        return {
+          customer: custView(c),
+          jobs: db.jobs.filter((j) => j.customer_id === c.id).sort((a, x) => `${x.date}${x.start_time}`.localeCompare(`${a.date}${a.start_time}`)).map((j) => ({ ...j, assigned_name: user(j.assigned_to)?.name || null })),
+          notes: db.notes.filter((n) => n.customer_id === c.id).sort((a, x) => x.created_at.localeCompare(a.created_at) || x.id - a.id).map((n) => ({ ...n, author: user(n.user_id)?.name })),
+        };
+      }
+      if (method === 'PATCH') {
+        const o = pick(b, CF, []); const before = c.stage;
+        Object.assign(c, o, { updated_at: stamp() });
+        if (o.stage && o.stage !== before) note(c.id, `Moved from ${LABEL[before]} to ${LABEL[o.stage]}`);
+        return { customer: custView(c) };
+      }
+      if (method === 'DELETE') {
+        admin();
+        const jobIds = db.jobs.filter((j) => j.customer_id === c.id).map((j) => j.id);
+        db.customers = db.customers.filter((x) => x.id !== c.id);
+        db.jobs = db.jobs.filter((j) => j.customer_id !== c.id);
+        db.notes = db.notes.filter((n) => n.customer_id !== c.id);
+        db.invoices = db.invoices.filter((i) => i.customer_id !== c.id);
+        db.invoices.forEach((i) => { if (jobIds.includes(i.job_id)) i.job_id = null; });
+        return { ok: true };
+      }
+    }
+
+    if (r === 'jobs') {
+      if (method === 'GET' && !id) {
+        const from = isDate(query.get('from')) ? query.get('from') : '0000-01-01';
+        const to = isDate(query.get('to')) ? query.get('to') : '9999-12-31';
+        const mine = query.get('mine') === '1';
+        return { jobs: db.jobs.filter((j) => j.date >= from && j.date <= to && (!mine || j.assigned_to === u.id)).sort((a, x) => `${a.date}${a.start_time}`.localeCompare(`${x.date}${x.start_time}`)).map(jobView) };
+      }
+      if (method === 'POST') {
+        const o = pick(b, JF, ['customer_id', 'title', 'date']);
+        const j = { id: ++db.seq.jobs, start_time: '08:00', duration_hours: 2, assigned_to: null, status: 'scheduled', notes: '', ...o, created_by: u.id, created_at: stamp() };
+        db.jobs.push(j);
+        const c = cust(j.customer_id);
+        if (['lead', 'contacted', 'estimate'].includes(c.stage)) { note(c.id, `Moved from ${LABEL[c.stage]} to Scheduled`); c.stage = 'scheduled'; c.updated_at = stamp(); }
+        note(c.id, `Scheduled "${j.title}" for ${j.date} at ${j.start_time}`);
+        return { job: jobView(j) };
+      }
+      const j = db.jobs.find((x) => x.id === Number(id)); if (!j) throw new E(404, 'Job not found');
+      if (method === 'GET') return { job: jobView(j) };
+      if (method === 'PATCH') { const o = pick(b, JF, []); delete o.customer_id; Object.assign(j, o); return { job: jobView(j) }; }
+      if (method === 'DELETE') { db.jobs = db.jobs.filter((x) => x.id !== j.id); db.invoices.forEach((i) => { if (i.job_id === j.id) i.job_id = null; }); return { ok: true }; }
+    }
+
+    if (r === 'settings') {
+      if (method === 'PUT') { admin(); for (const k of Object.keys(db.settings)) if (b[k] !== undefined) db.settings[k] = str(b[k], 2000); }
+      return { settings: { ...db.settings }, emailConfigured: false };
+    }
+
+    if (r === 'invoices') {
+      if (method === 'GET' && !id) {
+        const st = query.get('status'); const cid = query.get('customer_id');
+        return { invoices: db.invoices.filter((i) => (!st || i.status === st) && (!cid || i.customer_id === Number(cid))).sort((a, x) => x.issue_date.localeCompare(a.issue_date) || x.id - a.id).map(invView) };
+      }
+      const fields = (partial) => {
+        const o = {};
+        if (!partial || b.customer_id !== undefined) o.customer_id = JF.customer_id(b.customer_id);
+        if (b.job_id !== undefined) o.job_id = b.job_id === '' || b.job_id == null ? null : Number(b.job_id);
+        if (!partial || b.issue_date !== undefined) { if (!isDate(b.issue_date)) throw bad('A valid invoice date is required'); o.issue_date = b.issue_date; }
+        if (!partial || b.due_date !== undefined) { if (!isDate(b.due_date)) throw bad('A valid due date is required'); o.due_date = b.due_date; }
+        if (b.tax_rate !== undefined) { const t = Number(b.tax_rate); if (!Number.isFinite(t) || t < 0 || t > 100) throw bad('Tax rate must be between 0 and 100'); o.tax_rate = t; }
+        if (b.notes !== undefined) o.notes = str(b.notes, 4000);
+        if (b.status !== undefined) { if (!['draft', 'sent', 'paid', 'void'].includes(b.status)) throw bad('Invalid invoice status'); o.status = b.status; }
+        return o;
+      };
+      if (method === 'POST' && !id) {
+        const o = fields(false); const its = items(b.items);
+        const inv = { id: ++db.seq.invoices, job_id: null, tax_rate: Number(db.settings.default_tax_rate) || 0, notes: '', ...o, status: o.status && o.status !== 'paid' ? o.status : 'draft', sent_at: null, paid_at: null, created_by: u.id, created_at: stamp(), items: its };
+        inv.number = `YB-${1000 + inv.id}`; inv.public_token = `demo${inv.id}`;
+        db.invoices.push(inv); note(inv.customer_id, `Created invoice ${inv.number}`);
+        return { invoice: invView(inv) };
+      }
+      const inv = db.invoices.find((x) => x.id === Number(id)); if (!inv) throw new E(404, 'Invoice not found');
+      if (method === 'GET') { const v = invView(inv); v.public_url = '[link to invoice]'; v.public_html = invoiceDoc(v); return { invoice: v }; }
+      if (method === 'PATCH') {
+        const o = fields(true); const before = inv.status;
+        if (b.items !== undefined) o.items = items(b.items);
+        if (o.status === 'paid' && before !== 'paid') o.paid_at = new Date().toISOString();
+        if (o.status && o.status !== 'paid') o.paid_at = null;
+        Object.assign(inv, o);
+        if (o.status && o.status !== before) note(inv.customer_id, `Invoice ${inv.number} marked ${o.status}`);
+        return { invoice: invView(inv) };
+      }
+      if (method === 'DELETE') { admin(); db.invoices = db.invoices.filter((x) => x.id !== inv.id); return { ok: true }; }
+      if (method === 'POST' && sub === 'send') {
+        if (inv.status === 'void') throw bad('This invoice is void');
+        const v = invView(inv);
+        const byText = b.channel === 'text';
+        const to = byText ? (v.customer_phone || 'text message') : (str(b.to, 160) || v.customer_email);
+        if (!byText && !validEmail(to)) throw bad('Add a valid email address for the customer');
+        if (inv.status === 'draft') inv.status = 'sent';
+        inv.sent_at = stamp();
+        note(inv.customer_id, `Invoice ${inv.number} ${byText ? 'texted' : 'sent'} to ${to}`);
+        return { emailed: false, to, subject: `Invoice ${inv.number} from ${db.settings.company_name}`, message: str(b.message, 4000), link: '', invoice: invView(inv) };
+      }
+    }
+
+    if (M('GET', 'dashboard')) {
+      const t = isDate(query.get('today')) ? query.get('today') : today();
+      const counts = Object.fromEntries(STAGES.map((s) => [s, 0])); const values = Object.fromEntries(STAGES.map((s) => [s, 0]));
+      db.customers.forEach((c) => { counts[c.stage] += 1; values[c.stage] += c.estimated_value || 0; });
+      let outstanding = 0; let overdue = 0; let paid = 0;
+      db.invoices.forEach((i) => {
+        const tot = totals(i.items, i.tax_rate).total;
+        if (i.status === 'sent') { outstanding += tot; if (i.due_date < t) overdue += tot; } else if (i.status === 'paid' && String(i.paid_at).slice(0, 7) === t.slice(0, 7)) paid += tot;
+      });
+      const byTime = (a, x) => `${a.date}${a.start_time}`.localeCompare(`${x.date}${x.start_time}`);
+      return {
+        invoices: { outstanding: round2(outstanding), overdue: round2(overdue), paidThisMonth: round2(paid) }, counts, values,
+        today: db.jobs.filter((j) => j.date === t && j.status !== 'canceled').sort(byTime).map(jobView),
+        upcoming: db.jobs.filter((j) => j.date > t && j.status === 'scheduled').sort(byTime).slice(0, 8).map(jobView),
+        recentLeads: db.customers.filter((c) => c.stage === 'lead').sort((a, c) => c.created_at.localeCompare(a.created_at)).slice(0, 6).map(custView),
+      };
+    }
+    throw new E(404, 'Not found');
+  }
+
+  const realFetch = window.fetch.bind(window);
+  window.fetch = async (input, init = {}) => {
+    const url = new URL(typeof input === 'string' ? input : input.url, location.href);
+    if (!url.pathname.startsWith('/api/')) return realFetch(input, init);
+    const method = (init.method || 'GET').toUpperCase();
+    let body = {};
+    try { body = init.body ? JSON.parse(init.body) : {}; } catch { body = {}; }
+    let status = 200; let payload;
+    try { payload = handle(method, url.pathname, url.searchParams, body); if (method === 'POST' && !url.pathname.endsWith('/send')) status = 201; save(); }
+    catch (e) { status = e.status || 500; payload = { error: e.status ? e.message : 'Something went wrong' }; if (!e.status) console.error(e); }
+    return new Response(JSON.stringify(payload), { status, headers: { 'Content-Type': 'application/json' } });
+  };
+})();
+</script>
+<script>'use strict';
+
+/* =========================================================================
+   Yard Bros CRM — single-page front end
+   ========================================================================= */
+
+const STAGES = [
+  { id: 'lead', label: 'New Lead' },
+  { id: 'contacted', label: 'Contacted' },
+  { id: 'estimate', label: 'Estimate Sent' },
+  { id: 'scheduled', label: 'Scheduled' },
+  { id: 'in_progress', label: 'In Progress' },
+  { id: 'completed', label: 'Completed' },
+  { id: 'lost', label: 'Lost' },
+];
+const stageLabel = (id) => (STAGES.find((s) => s.id === id) || { label: id }).label;
+
+const PROJECT_TYPES = [
+  'Lawn Mowing / Maintenance', 'Landscape Design & Install', 'Hardscaping / Patio', 'Retaining Wall',
+  'Sod Installation', 'Seeding & Aeration', 'Mulch & Bed Cleanup', 'Tree & Shrub Trimming',
+  'Irrigation / Sprinklers', 'Spring Cleanup', 'Fall Cleanup / Leaf Removal', 'Fencing', 'Snow Removal',
+];
+const SOURCES = ['Referral', 'Google', 'Facebook', 'Instagram', 'Yard sign', 'Door hanger', 'Repeat customer', 'Nextdoor', 'Other'];
+const SERVICE_PRESETS = [
+  ['Lawn mowing, edging & blowing', 45], ['Mulch install (per yard)', 85], ['Bed cleanup & weeding', 120],
+  ['Shrub trimming', 150], ['Sod install (per sq ft)', 1.5], ['Core aeration', 95], ['Leaf removal', 175], ['Labor (per hour)', 55],
+];
+
+const LOGO = window.YB_LOGO;
+const state = { me: null, users: [], settings: null, emailConfigured: false };
+
+/* ------------------------------------------------------------------ utils */
+
+const $ = (sel, root = document) => root.querySelector(sel);
+const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const money = (n) => `$${Number(n || 0).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+const money0 = (n) => `$${Math.round(Number(n || 0)).toLocaleString('en-US')}`;
+const pad = (n) => String(n).padStart(2, '0');
+const toISO = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const todayISO = () => toISO(new Date());
+const parseISO = (s) => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+const addDays = (s, n) => { const d = parseISO(s); d.setDate(d.getDate() + n); return toISO(d); };
+const fmtDate = (s, opts = { month: 'short', day: 'numeric', year: 'numeric' }) => (s ? parseISO(s.slice(0, 10)).toLocaleDateString('en-US', opts) : '');
+const fmtDay = (s) => fmtDate(s, { weekday: 'short', month: 'short', day: 'numeric' });
+function fmtTime(t) {
+  if (!t) return '';
+  const [h, m] = t.split(':').map(Number);
+  return `${((h + 11) % 12) + 1}:${pad(m)} ${h < 12 ? 'AM' : 'PM'}`;
+}
+function fmtStamp(s) {
+  if (!s) return '';
+  const d = new Date(s.includes('T') ? s : `${s.replace(' ', 'T')}Z`);
+  return d.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+}
+function startOfWeek(s) { const d = parseISO(s); const dow = (d.getDay() + 6) % 7; d.setDate(d.getDate() - dow); return toISO(d); }
+const telHref = (p) => `tel:${String(p).replace(/[^\d+]/g, '')}`;
+const smsHref = (p) => `sms:${String(p).replace(/[^\d+]/g, '')}`;
+const mapsHref = (c) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([c.address, c.city, c.zip].filter(Boolean).join(', '))}`;
+const isAdmin = () => state.me && state.me.role === 'admin';
+const fullAddress = (a, city, zip) => [a, [city, zip].filter(Boolean).join(' ')].filter(Boolean).join(', ');
+
+async function api(method, url, body) {
+  const res = await fetch(url, {
+    method,
+    headers: body !== undefined || method !== 'GET' ? { 'Content-Type': 'application/json' } : {},
+    body: body !== undefined ? JSON.stringify(body) : method !== 'GET' ? '{}' : undefined,
+    credentials: 'same-origin',
+  });
+  let data = {};
+  try { data = await res.json(); } catch { /* empty */ }
+  if (res.status === 401 && state.me) { state.me = null; boot(); }
+  if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
+  return data;
+}
+
+let toastTimer;
+function toast(msg, isErr = false) {
+  const t = $('#toast');
+  t.textContent = msg;
+  t.className = `show${isErr ? ' err' : ''}`;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.className = ''; }, 3000);
+}
+
+function formData(form) {
+  const out = {};
+  for (const el of form.elements) {
+    if (!el.name) continue;
+    out[el.name] = el.type === 'checkbox' ? el.checked : el.value;
+  }
+  return out;
+}
+
+function showError(form, msg) {
+  let box = $('.error', form);
+  if (!box) { box = document.createElement('div'); box.className = 'error'; form.prepend(box); }
+  box.textContent = msg;
+  box.scrollIntoView({ block: 'nearest' });
+}
+
+async function submitting(btn, fn) {
+  const label = btn.innerHTML;
+  btn.disabled = true; btn.textContent = 'Saving…';
+  try { return await fn(); } finally { btn.disabled = false; btn.innerHTML = label; }
+}
+
+const userOptions = (selected, { blank = 'Unassigned', activeOnly = true } = {}) =>
+  `<option value="">${esc(blank)}</option>` + state.users
+    .filter((u) => !activeOnly || u.active || u.id === Number(selected))
+    .map((u) => `<option value="${u.id}" ${u.id === Number(selected) ? 'selected' : ''}>${esc(u.name)}</option>`).join('');
+
+const stageOptions = (selected) => STAGES.map((s) => `<option value="${s.id}" ${s.id === selected ? 'selected' : ''}>${s.label}</option>`).join('');
+
+async function loadUsers() { state.users = (await api('GET', '/api/users')).users; }
+
+/* ------------------------------------------------------------------ icons */
+
+const I = {
+  dashboard: '<path d="M3 13h8V3H3zm0 8h8v-6H3zm10 0h8V11h-8zm0-18v6h8V3z"/>',
+  pipeline: '<path d="M3 4h4v16H3zm7 0h4v11h-4zm7 0h4v7h-4z"/>',
+  customers: '<path d="M16 11a4 4 0 1 0-4-4 4 4 0 0 0 4 4zm-8 0a3 3 0 1 0-3-3 3 3 0 0 0 3 3zm0 2c-2.7 0-8 1.3-8 4v3h8v-3c0-1.2.5-2.2 1.3-3A11 11 0 0 0 8 13zm8 0c-2.7 0-8 1.3-8 4v3h16v-3c0-2.7-5.3-4-8-4z"/>',
+  schedule: '<path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14zM7 11h5v5H7z"/>',
+  invoices: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm-1 7V3.5L18.5 9zM8 13h8v2H8zm0 4h8v2H8z"/>',
+  team: '<path d="M12 1 3 5v6c0 5.5 3.8 10.7 9 12 5.2-1.3 9-6.5 9-12V5zm0 6a3 3 0 1 1-3 3 3 3 0 0 1 3-3zm5.1 11.3A8 8 0 0 1 12 21a8 8 0 0 1-5.1-2.7c.1-1.7 3.4-2.6 5.1-2.6s5 .9 5.1 2.6z"/>',
+  settings: '<path d="M19.4 13a7.7 7.7 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.3 7.3 0 0 0-1.7-1L15 3h-4l-.4 2.9a7.3 7.3 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.7 7.7 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.3 7.3 0 0 0 1.7 1L11 21h4l.4-2.9a7.3 7.3 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 3.5-3.5 3.5 3.5 0 0 1-3.5 3.5z"/>',
+};
+const icon = (name) => `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">${I[name]}</svg>`;
+
+/* ------------------------------------------------------------------ modals */
+
+function openModal({ title, body, foot = '', wide = false, onMount }) {
+  const overlay = document.createElement('div');
+  overlay.className = 'overlay';
+  overlay.innerHTML = `
+    <div class="modal ${wide ? 'wide' : ''}" role="dialog" aria-modal="true" aria-label="${esc(title)}">
+      <div class="modal-head"><h2>${title}</h2><button class="x" aria-label="Close">&times;</button></div>
+      <div class="modal-body">${body}</div>
+      ${foot ? `<div class="modal-foot">${foot}</div>` : ''}
+    </div>`;
+  const close = () => overlay.remove();
+  overlay.close = close;
+  $('.x', overlay).onclick = close;
+  overlay.addEventListener('mousedown', (e) => { if (e.target === overlay) close(); });
+  $('#modal-root').appendChild(overlay);
+  const first = $('input:not([type=hidden]), select, textarea', overlay);
+  if (first && window.innerWidth > 760) first.focus();
+  if (onMount) onMount(overlay, close);
+  return overlay;
+}
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') { const all = $$('#modal-root .overlay'); if (all.length) all[all.length - 1].remove(); }
+});
+const closeAllModals = () => { $('#modal-root').innerHTML = ''; };
+
+function confirmBox(message, okLabel = 'Confirm', danger = true) {
+  return new Promise((resolve) => {
+    openModal({
+      title: 'Are you sure?',
+      body: `<p style="margin:0">${esc(message)}</p>`,
+      foot: `<button class="btn" data-no>Cancel</button><button class="btn ${danger ? 'danger' : 'primary'}" data-yes>${esc(okLabel)}</button>`,
+      onMount(el, close) {
+        $('[data-no]', el).onclick = () => { close(); resolve(false); };
+        $('[data-yes]', el).onclick = () => { close(); resolve(true); };
+      },
+    });
+  });
+}
+
+/* ------------------------------------------------------------------ auth */
+
+function renderAuth(needsSetup) {
+  $('#app').innerHTML = `
+    <div class="auth-wrap"><form class="auth-card" novalidate>
+      <img class="logo" src="${LOGO}" alt="Yard Bros">
+      <h1>${needsSetup ? 'Welcome to Yard Bros' : 'Sign in'}</h1>
+      <p class="lead muted">${needsSetup ? 'Create the owner admin account to get started.' : 'Yard Bros team CRM'}</p>
+      ${needsSetup ? `<div class="field"><label for="a-name">Your name</label><input id="a-name" name="name" autocomplete="name" required></div>` : ''}
+      <div class="field"><label for="a-email">Email</label><input id="a-email" name="email" type="email" autocomplete="username" required></div>
+      <div class="field"><label for="a-pass">Password${needsSetup ? ' (8+ characters)' : ''}</label>
+        <input id="a-pass" name="password" type="password" autocomplete="${needsSetup ? 'new-password' : 'current-password'}" required></div>
+      <button class="btn primary" type="submit">${needsSetup ? 'Create admin account' : 'Sign in'}</button>
+      ${needsSetup ? '' : '<p class="small muted" style="text-align:center;margin:16px 0 0">Demo accounts (password <b>demo1234</b>):<br>owner@yardbros.demo (admin) · jake@yardbros.demo (employee)</p>'}
+    </form></div>`;
+  const form = $('form');
+  form.onsubmit = async (e) => {
+    e.preventDefault();
+    const btn = $('button[type=submit]', form);
+    try {
+      const { user } = await submitting(btn, () => api('POST', needsSetup ? '/api/setup' : '/api/login', formData(form)));
+      state.me = user;
+      await startApp();
+    } catch (err) { showError(form, err.message); }
+  };
+}
+
+async function boot() {
+  closeAllModals();
+  try {
+    const { user } = await api('GET', '/api/me');
+    state.me = user;
+    await startApp();
+  } catch {
+    const { needsSetup } = await api('GET', '/api/setup-status');
+    renderAuth(needsSetup);
+  }
+}
+
+async function startApp() {
+  await loadUsers();
+  const s = await api('GET', '/api/settings');
+  state.settings = s.settings; state.emailConfigured = s.emailConfigured;
+  renderShell();
+  route();
+}
+
+/* ------------------------------------------------------------------ shell & routing */
+
+const NAV = [
+  { id: 'dashboard', label: 'Dashboard' },
+  { id: 'pipeline', label: 'Pipeline' },
+  { id: 'customers', label: 'Customers' },
+  { id: 'schedule', label: 'Schedule' },
+  { id: 'invoices', label: 'Invoices' },
+  { id: 'team', label: 'Team', admin: true },
+  { id: 'company', label: 'Settings' },
+];
+
+function renderShell() {
+  const items = NAV.filter((n) => !n.admin || isAdmin());
+  const links = items.map((n) => `<a href="#${n.id}" data-nav="${n.id}">${icon(n.id === 'company' ? 'settings' : n.id)}<span>${n.label}</span></a>`).join('');
+  $('#app').innerHTML = `
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand"><img src="${LOGO}" alt=""><div><b>YARD BROS</b><span>Landscaping CRM</span></div></div>
+        <nav class="nav">${links}</nav>
+        <div class="me"><b>${esc(state.me.name)}</b><span class="pill role-${state.me.role}" style="margin-top:4px">${state.me.role === 'admin' ? 'Admin' : 'Employee'}</span>
+          <button class="btn sm" data-logout>Sign out</button></div>
+      </aside>
+      <div>
+        <header class="topbar"><img src="${LOGO}" alt=""><b>YARD BROS</b><button class="btn sm" data-logout>Sign out</button></header>
+        <main class="main" id="view"></main>
+      </div>
+    </div>
+    <nav class="mobile-nav">${links}</nav>`;
+  $$('[data-logout]').forEach((b) => { b.onclick = async () => { await api('POST', '/api/logout'); state.me = null; location.hash = ''; boot(); }; });
+}
+
+const VIEWS = {};
+let currentView = null;
+function route() {
+  if (!state.me) return;
+  let id = (location.hash.replace(/^#\/?/, '').split('?')[0]) || 'dashboard';
+  if (!VIEWS[id] || (id === 'team' && !isAdmin())) id = 'dashboard';
+  currentView = id;
+  $$('[data-nav]').forEach((a) => a.classList.toggle('active', a.dataset.nav === id));
+  const view = $('#view');
+  view.innerHTML = '<div class="empty">Loading…</div>';
+  VIEWS[id](view).catch((e) => { view.innerHTML = `<div class="error">${esc(e.message)}</div>`; });
+}
+window.addEventListener('hashchange', route);
+const refresh = () => { if (currentView) VIEWS[currentView]($('#view')).catch((e) => toast(e.message, true)); };
+
+/* ------------------------------------------------------------------ dashboard */
+
+VIEWS.dashboard = async (view) => {
+  const d = await api('GET', `/api/dashboard?today=${todayISO()}`);
+  const open = d.counts.lead + d.counts.contacted + d.counts.estimate;
+  const openValue = d.values.lead + d.values.contacted + d.values.estimate;
+  const max = Math.max(1, ...STAGES.map((s) => d.counts[s.id]));
+  view.innerHTML = `
+    <div class="page-head">
+      <div><h1>Hey ${esc(state.me.name.split(' ')[0])} 👋</h1><div class="muted">${fmtDate(todayISO(), { weekday: 'long', month: 'long', day: 'numeric' })}</div></div>
+      <div class="actions"><button class="btn primary" data-new-customer>+ New customer</button><button class="btn" data-new-job>+ Schedule job</button></div>
+    </div>
+    <div class="stats">
+      <div class="card stat"><div class="k">Open leads</div><div class="v">${open}</div><div class="s">${money0(openValue)} potential</div></div>
+      <div class="card stat"><div class="k">Jobs today</div><div class="v">${d.today.length}</div><div class="s">${d.upcoming.length ? `Next: ${fmtDay(d.upcoming[0].date)}` : 'Nothing else booked'}</div></div>
+      <div class="card stat"><div class="k">Unpaid invoices</div><div class="v">${money0(d.invoices.outstanding)}</div><div class="s" style="${d.invoices.overdue ? 'color:var(--danger)' : ''}">${money0(d.invoices.overdue)} overdue</div></div>
+      <div class="card stat"><div class="k">Paid this month</div><div class="v">${money0(d.invoices.paidThisMonth)}</div><div class="s">${d.counts.completed} jobs completed all-time</div></div>
+    </div>
+    <div class="dash-grid">
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div class="card"><div class="card-head"><h2>Today's jobs</h2><a href="#schedule" class="small">Full schedule →</a></div>
+          ${d.today.length ? d.today.map(jobRow).join('') : '<div class="empty">No jobs on the schedule today.</div>'}</div>
+        <div class="card"><div class="card-head"><h2>Coming up</h2></div>
+          ${d.upcoming.length ? d.upcoming.map((j) => jobRow(j, true)).join('') : '<div class="empty">No upcoming jobs. Schedule one from a customer.</div>'}</div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div class="card"><div class="card-head"><h2>Pipeline</h2><a href="#pipeline" class="small">Open board →</a></div>
+          <div class="card-body funnel">${STAGES.map((s) => `
+            <div class="funnel-row"><span>${s.label}</span><div class="funnel-bar"><i style="width:${(d.counts[s.id] / max) * 100}%"></i></div><b style="text-align:right">${d.counts[s.id]}</b></div>`).join('')}
+          </div></div>
+        <div class="card"><div class="card-head"><h2>New leads</h2></div>
+          ${d.recentLeads.length ? d.recentLeads.map((c) => `
+            <div class="list-row" data-customer="${c.id}"><div class="grow"><b>${esc(c.name)}</b><span class="small muted">${esc(c.project_type || 'Project TBD')} · ${esc(c.phone || 'no phone')}</span></div>
+            <span class="small muted">${fmtStamp(c.created_at)}</span></div>`).join('') : '<div class="empty">No new leads right now.</div>'}</div>
+      </div>
+    </div>`;
+  bindCommon(view);
+};
+
+function jobRow(j, showDate = false) {
+  return `<div class="list-row" data-job="${j.id}">
+    <div class="time">${showDate ? `${fmtDate(j.date, { month: 'short', day: 'numeric' })}<div class="small muted" style="font-weight:500">${fmtTime(j.start_time)}</div>` : fmtTime(j.start_time)}</div>
+    <div class="grow"><b>${esc(j.customer_name)} — ${esc(j.title)}</b>
+      <span class="small muted">${esc(fullAddress(j.customer_address, j.customer_city, '') || 'No address')} · ${esc(j.assigned_name || 'Unassigned')}</span></div>
+    ${j.status !== 'scheduled' ? `<span class="pill ${j.status}">${j.status}</span>` : ''}
+  </div>`;
+}
+
+function bindCommon(root) {
+  $$('[data-customer]', root).forEach((el) => { el.onclick = () => openCustomer(Number(el.dataset.customer)); });
+  $$('[data-job]', root).forEach((el) => { el.onclick = () => openJob(Number(el.dataset.job)); });
+  $$('[data-invoice]', root).forEach((el) => { el.onclick = () => openInvoice(Number(el.dataset.invoice)); });
+  $$('[data-new-customer]', root).forEach((el) => { el.onclick = () => customerForm(); });
+  $$('[data-new-job]', root).forEach((el) => { el.onclick = () => jobForm({}); });
+  $$('[data-new-invoice]', root).forEach((el) => { el.onclick = () => invoiceForm({}); });
+}
+
+/* ------------------------------------------------------------------ pipeline */
+
+let pipelineMine = false;
+VIEWS.pipeline = async (view) => {
+  const { customers } = await api('GET', '/api/customers');
+  const list = pipelineMine ? customers.filter((c) => c.assigned_to === state.me.id) : customers;
+  view.innerHTML = `
+    <div class="page-head">
+      <div><h1>Customer pipeline</h1><div class="muted small">Drag cards between stages. Scheduling a job moves a customer to Scheduled automatically.</div></div>
+      <div class="actions">
+        <div class="tabs"><button data-f="all" class="${pipelineMine ? '' : 'on'}">Everyone</button><button data-f="mine" class="${pipelineMine ? 'on' : ''}">Assigned to me</button></div>
+        <button class="btn primary" data-new-customer>+ New customer</button>
+      </div>
+    </div>
+    <div class="board">${STAGES.map((s) => {
+      const cards = list.filter((c) => c.stage === s.id);
+      const total = cards.reduce((sum, c) => sum + (c.estimated_value || 0), 0);
+      return `<section class="column" data-stage="${s.id}">
+        <div class="column-head"><b>${s.label} <span class="pill ${s.id}" style="margin-left:4px">${cards.length}</span></b><span>${money0(total)}</span></div>
+        ${cards.map((c) => `
+          <article class="deal" draggable="true" data-id="${c.id}">
+            <b>${esc(c.name)}</b>
+            <div class="meta">${esc(c.project_type || 'Project TBD')}</div>
+            ${c.phone ? `<div class="meta">${esc(c.phone)}</div>` : ''}
+            ${c.next_job ? `<div class="meta">📅 ${fmtDay(c.next_job.slice(0, 10))} ${fmtTime(c.next_job.slice(11))}</div>` : ''}
+            <div class="row"><span class="value">${c.estimated_value ? money0(c.estimated_value) : ''}</span><span class="small muted">${esc(c.assigned_name || '')}</span></div>
+            <select aria-label="Move ${esc(c.name)} to stage">${stageOptions(c.stage)}</select>
+          </article>`).join('') || '<div class="small muted" style="padding:4px">Nothing here</div>'}
+      </section>`;
+    }).join('')}</div>`;
+  bindCommon(view);
+  $$('[data-f]', view).forEach((b) => { b.onclick = () => { pipelineMine = b.dataset.f === 'mine'; refresh(); }; });
+
+  const move = async (id, stage) => {
+    try { await api('PATCH', `/api/customers/${id}`, { stage }); toast(`Moved to ${stageLabel(stage)}`); } catch (e) { toast(e.message, true); }
+    refresh();
+  };
+  $$('.deal', view).forEach((card) => {
+    card.addEventListener('click', (e) => { if (e.target.tagName !== 'SELECT') openCustomer(Number(card.dataset.id)); });
+    card.addEventListener('dragstart', (e) => { e.dataTransfer.setData('text/plain', card.dataset.id); card.classList.add('dragging'); });
+    card.addEventListener('dragend', () => card.classList.remove('dragging'));
+    $('select', card).addEventListener('change', (e) => move(card.dataset.id, e.target.value));
+  });
+  $$('.column', view).forEach((col) => {
+    col.addEventListener('dragover', (e) => { e.preventDefault(); col.classList.add('drag-over'); });
+    col.addEventListener('dragleave', () => col.classList.remove('drag-over'));
+    col.addEventListener('drop', (e) => {
+      e.preventDefault(); col.classList.remove('drag-over');
+      const id = e.dataTransfer.getData('text/plain');
+      const card = $(`.deal[data-id="${id}"]`, view);
+      if (card && card.closest('.column') !== col) move(id, col.dataset.stage);
+    });
+  });
+};
+
+/* ------------------------------------------------------------------ customers */
+
+let customerSearch = ''; let customerStage = '';
+VIEWS.customers = async (view) => {
+  const { customers } = await api('GET', `/api/customers?q=${encodeURIComponent(customerSearch)}`);
+  const list = customerStage ? customers.filter((c) => c.stage === customerStage) : customers;
+  view.innerHTML = `
+    <div class="page-head"><h1>Customers</h1><div class="actions"><button class="btn primary" data-new-customer>+ New customer</button></div></div>
+    <div class="toolbar">
+      <input type="search" placeholder="Search name, phone, address, project…" value="${esc(customerSearch)}" aria-label="Search customers">
+      <select aria-label="Filter by stage"><option value="">All stages</option>${stageOptions(customerStage)}</select>
+    </div>
+    <div class="card table-wrap">
+      ${list.length ? `<table class="data"><thead><tr><th>Name</th><th>Phone</th><th class="hide-sm">Address</th><th class="hide-sm">Project</th><th>Stage</th><th class="num hide-sm">Est. value</th><th class="hide-sm">Assigned</th></tr></thead><tbody>
+        ${list.map((c) => `<tr class="click" data-customer="${c.id}">
+          <td><b>${esc(c.name)}</b></td><td>${esc(c.phone)}</td>
+          <td class="hide-sm">${esc(fullAddress(c.address, c.city, c.zip))}</td><td class="hide-sm">${esc(c.project_type)}</td>
+          <td><span class="pill ${c.stage}">${stageLabel(c.stage)}</span></td>
+          <td class="num hide-sm">${c.estimated_value ? money0(c.estimated_value) : ''}</td><td class="hide-sm">${esc(c.assigned_name || '')}</td></tr>`).join('')}
+      </tbody></table>` : `<div class="empty">${customerSearch || customerStage ? 'No customers match.' : 'No customers yet. Add your first one!'}</div>`}
+    </div>`;
+  bindCommon(view);
+  const search = $('input[type=search]', view);
+  let t;
+  search.oninput = () => { clearTimeout(t); t = setTimeout(() => { customerSearch = search.value; refresh(); }, 250); };
+  if (customerSearch) { search.focus(); search.setSelectionRange(search.value.length, search.value.length); }
+  $('select', view).onchange = (e) => { customerStage = e.target.value; refresh(); };
+};
+
+function customerForm(c = null, onSaved) {
+  const v = c || { stage: 'lead', preferred_contact: 'phone', assigned_to: '' };
+  openModal({
+    title: c ? `Edit ${esc(c.name)}` : 'New customer',
+    wide: true,
+    body: `<form novalidate>
+      <div class="form-section">Contact</div>
+      <div class="grid2">
+        <div class="field"><label>Full name *</label><input name="name" value="${esc(v.name)}" required></div>
+        <div class="field"><label>Phone</label><input name="phone" type="tel" value="${esc(v.phone)}"></div>
+        <div class="field"><label>Email</label><input name="email" type="email" value="${esc(v.email)}"></div>
+        <div class="field"><label>Preferred contact</label><select name="preferred_contact">
+          ${['phone', 'text', 'email'].map((p) => `<option value="${p}" ${v.preferred_contact === p ? 'selected' : ''}>${p[0].toUpperCase() + p.slice(1)}</option>`).join('')}</select></div>
+      </div>
+      <div class="form-section">Property</div>
+      <div class="grid3">
+        <div class="field span2"><label>Street address</label><input name="address" value="${esc(v.address)}" autocomplete="street-address"></div>
+        <div class="field"><label>Gate / access code</label><input name="gate_code" value="${esc(v.gate_code)}"></div>
+        <div class="field"><label>City</label><input name="city" value="${esc(v.city)}"></div>
+        <div class="field"><label>ZIP</label><input name="zip" value="${esc(v.zip)}"></div>
+        <div class="field"><label>Property / lot size</label><input name="property_size" value="${esc(v.property_size)}" placeholder="e.g. 1/4 acre"></div>
+      </div>
+      <div class="form-section">Project</div>
+      <div class="grid2">
+        <div class="field"><label>Project type</label><input name="project_type" list="dl-types" value="${esc(v.project_type)}" placeholder="Pick or type"></div>
+        <div class="field"><label>Estimated value ($)</label><input name="estimated_value" type="number" min="0" step="0.01" value="${v.estimated_value || ''}"></div>
+        <div class="field span2"><label>Project details</label><textarea name="description" placeholder="What does the customer want done? Measurements, materials, pets, special requests…">${esc(v.description)}</textarea></div>
+        <div class="field"><label>Lead source</label><input name="source" list="dl-sources" value="${esc(v.source)}"></div>
+        <div class="field"><label>Pipeline stage</label><select name="stage">${stageOptions(v.stage)}</select></div>
+        <div class="field"><label>Assigned to</label><select name="assigned_to">${userOptions(v.assigned_to)}</select></div>
+      </div>
+      <datalist id="dl-types">${PROJECT_TYPES.map((p) => `<option value="${esc(p)}">`).join('')}</datalist>
+      <datalist id="dl-sources">${SOURCES.map((p) => `<option value="${esc(p)}">`).join('')}</datalist>
+    </form>`,
+    foot: `<button class="btn" data-cancel>Cancel</button><button class="btn primary" data-save>${c ? 'Save changes' : 'Add customer'}</button>`,
+    onMount(el, close) {
+      const form = $('form', el);
+      $('[data-cancel]', el).onclick = close;
+      const save = async () => {
+        try {
+          const body = formData(form);
+          const res = await submitting($('[data-save]', el), () => (c ? api('PATCH', `/api/customers/${c.id}`, body) : api('POST', '/api/customers', body)));
+          close();
+          toast(c ? 'Customer updated' : 'Customer added');
+          refresh();
+          if (onSaved) onSaved(res.customer); else if (!c) openCustomer(res.customer.id);
+        } catch (e) { showError(form, e.message); }
+      };
+      $('[data-save]', el).onclick = save;
+      form.onsubmit = (e) => { e.preventDefault(); save(); };
+    },
+  });
+}
+
+async function openCustomer(id) {
+  let data; let invoices;
+  try {
+    [data, { invoices }] = await Promise.all([api('GET', `/api/customers/${id}`), api('GET', `/api/invoices?customer_id=${id}`)]);
+  } catch (e) { return toast(e.message, true); }
+  const { customer: c, jobs, notes } = data;
+  const addr = fullAddress(c.address, c.city, c.zip);
+  const field = (k, v, full) => `<div class="${full ? 'full' : ''}"><div class="k">${k}</div><div class="v">${v || '<span class="muted">—</span>'}</div></div>`;
+  const overlay = openModal({
+    title: `${esc(c.name)} <span class="pill ${c.stage}" style="vertical-align:middle;margin-left:6px">${stageLabel(c.stage)}</span>`,
+    wide: true,
+    body: `
+      <div class="quick">
+        ${c.phone ? `<a class="btn sm" href="${telHref(c.phone)}">📞 Call</a><a class="btn sm" href="${smsHref(c.phone)}">💬 Text</a>` : ''}
+        ${c.email ? `<a class="btn sm" href="mailto:${esc(c.email)}">✉️ Email</a>` : ''}
+        ${addr ? `<a class="btn sm" href="${mapsHref(c)}" target="_blank" rel="noopener">📍 Directions</a>` : ''}
+        <button class="btn sm accent" data-sched>+ Schedule job</button>
+        <button class="btn sm" data-inv>+ Create invoice</button>
+      </div>
+      <div class="detail-grid">
+        ${field('Phone', esc(c.phone))}${field('Email', esc(c.email))}
+        ${field('Address', esc(addr), true)}
+        ${field('Gate / access code', esc(c.gate_code))}${field('Preferred contact', esc(c.preferred_contact))}
+        ${field('Project type', esc(c.project_type))}${field('Estimated value', c.estimated_value ? money(c.estimated_value) : '')}
+        ${field('Project details', `<div style="white-space:pre-wrap">${esc(c.description)}</div>`, true)}
+        ${field('Property size', esc(c.property_size))}${field('Lead source', esc(c.source))}
+        <div><div class="k">Pipeline stage</div><select data-stage style="margin-top:4px">${stageOptions(c.stage)}</select></div>
+        <div><div class="k">Assigned to</div><select data-assign style="margin-top:4px">${userOptions(c.assigned_to)}</select></div>
+      </div>
+
+      <div class="section"><div class="section-head"><h3>Scheduled jobs (${jobs.length})</h3></div>
+        ${jobs.length ? jobs.map((j) => `<div class="mini" data-job="${j.id}"><div><b>${esc(j.title)}</b><div class="small muted">${fmtDay(j.date)} · ${fmtTime(j.start_time)} · ${j.duration_hours}h · ${esc(j.assigned_name || 'Unassigned')}</div></div><span class="pill ${j.status}">${j.status}</span></div>`).join('') : '<div class="small muted">No jobs yet.</div>'}
+      </div>
+
+      <div class="section"><div class="section-head"><h3>Invoices (${invoices.length})</h3></div>
+        ${invoices.length ? invoices.map((i) => `<div class="mini" data-invoice="${i.id}"><div><b>${esc(i.number)}</b> <span class="small muted">· ${fmtDate(i.issue_date)}</span></div><div style="display:flex;gap:8px;align-items:center"><b>${money(i.total)}</b>${invoicePill(i)}</div></div>`).join('') : '<div class="small muted">No invoices yet.</div>'}
+      </div>
+
+      <div class="section"><div class="section-head"><h3>Notes & activity</h3></div>
+        <form data-note style="display:flex;gap:8px;margin-bottom:12px"><input name="body" placeholder="Add a note (call outcome, measurements, special requests…)" aria-label="New note"><button class="btn primary">Add</button></form>
+        ${notes.map((n) => `<div class="note"><div class="by">${esc(n.author || 'Someone')} · ${fmtStamp(n.created_at)}</div><div class="body">${esc(n.body)}</div></div>`).join('') || '<div class="small muted">No notes yet.</div>'}
+      </div>`,
+    foot: `${isAdmin() ? '<button class="btn danger left" data-del>Delete customer</button>' : ''}<button class="btn" data-close>Close</button><button class="btn primary" data-edit>Edit details</button>`,
+    onMount(el, close) {
+      const reopen = () => { close(); return openCustomer(id); };
+      bindCommon(el);
+      $('[data-close]', el).onclick = close;
+      $('[data-edit]', el).onclick = () => { close(); customerForm(c, () => openCustomer(id)); };
+      $('[data-sched]', el).onclick = () => jobForm({ customer_id: c.id, title: c.project_type }, reopen);
+      $('[data-inv]', el).onclick = () => invoiceForm({ customer_id: c.id }, reopen);
+      $('[data-stage]', el).onchange = async (e) => {
+        try { await api('PATCH', `/api/customers/${id}`, { stage: e.target.value }); toast(`Moved to ${stageLabel(e.target.value)}`); refresh(); reopen(); } catch (err) { toast(err.message, true); }
+      };
+      $('[data-assign]', el).onchange = async (e) => {
+        try { await api('PATCH', `/api/customers/${id}`, { assigned_to: e.target.value }); toast('Assignment updated'); refresh(); } catch (err) { toast(err.message, true); }
+      };
+      $('[data-note]', el).onsubmit = async (e) => {
+        e.preventDefault();
+        const body = e.target.body.value.trim();
+        if (!body) return;
+        try { await api('POST', `/api/customers/${id}/notes`, { body }); reopen(); } catch (err) { toast(err.message, true); }
+      };
+      const del = $('[data-del]', el);
+      if (del) del.onclick = async () => {
+        if (!(await confirmBox(`Delete ${c.name}? This also deletes their jobs, invoices and notes.`, 'Delete customer'))) return;
+        try { await api('DELETE', `/api/customers/${id}`); close(); toast('Customer deleted'); refresh(); } catch (err) { toast(err.message, true); }
+      };
+    },
+  });
+  return overlay;
+}
+
+/* ------------------------------------------------------------------ schedule */
+
+let weekStart = null; let scheduleMine = false;
+VIEWS.schedule = async (view) => {
+  if (!weekStart) weekStart = startOfWeek(todayISO());
+  const end = addDays(weekStart, 6);
+  const { jobs } = await api('GET', `/api/jobs?from=${weekStart}&to=${end}${scheduleMine ? '&mine=1' : ''}`);
+  const today = todayISO();
+  const days = [...Array(7)].map((_, i) => addDays(weekStart, i));
+  view.innerHTML = `
+    <div class="page-head">
+      <h1>Schedule</h1>
+      <div class="actions">
+        <div class="week-nav"><button class="btn sm" data-prev aria-label="Previous week">‹</button><b>${fmtDate(weekStart, { month: 'short', day: 'numeric' })} – ${fmtDate(end, { month: 'short', day: 'numeric', year: 'numeric' })}</b><button class="btn sm" data-next aria-label="Next week">›</button><button class="btn sm" data-today>Today</button></div>
+        <div class="tabs"><button data-f="all" class="${scheduleMine ? '' : 'on'}">All crews</button><button data-f="mine" class="${scheduleMine ? 'on' : ''}">My jobs</button></div>
+        <button class="btn primary" data-new-job>+ Schedule job</button>
+      </div>
+    </div>
+    <div class="week">${days.map((d) => {
+      const dj = jobs.filter((j) => j.date === d);
+      return `<div class="day ${d === today ? 'today' : ''}">
+        <div class="day-head"><div><b>${fmtDate(d, { weekday: 'short' })}</b> <span class="date">${parseISO(d).getDate()}</span></div><button data-add="${d}" aria-label="Add job on ${fmtDay(d)}">+</button></div>
+        <div class="day-body">${dj.map((j) => `
+          <div class="job ${j.status}" data-job="${j.id}">
+            <span class="t">${fmtTime(j.start_time)}</span> · ${j.duration_hours}h
+            <b>${esc(j.customer_name)}</b>
+            <div>${esc(j.title)}</div>
+            <div class="muted">${esc(j.customer_address || '')}</div>
+            <div class="muted">👷 ${esc(j.assigned_name || 'Unassigned')}</div>
+          </div>`).join('')}</div>
+      </div>`;
+    }).join('')}</div>`;
+  bindCommon(view);
+  $('[data-prev]', view).onclick = () => { weekStart = addDays(weekStart, -7); refresh(); };
+  $('[data-next]', view).onclick = () => { weekStart = addDays(weekStart, 7); refresh(); };
+  $('[data-today]', view).onclick = () => { weekStart = startOfWeek(todayISO()); refresh(); };
+  $$('[data-f]', view).forEach((b) => { b.onclick = () => { scheduleMine = b.dataset.f === 'mine'; refresh(); }; });
+  $$('[data-add]', view).forEach((b) => { b.onclick = () => jobForm({ date: b.dataset.add }); });
+};
+
+async function jobForm(preset = {}, onSaved) {
+  const editing = !!preset.id;
+  let customers = [];
+  if (!preset.customer_id || !editing) {
+    try { customers = (await api('GET', '/api/customers')).customers.filter((c) => c.stage !== 'lost'); } catch (e) { return toast(e.message, true); }
+  }
+  if (!editing && !preset.customer_id && !customers.length) {
+    toast('Add a customer first, then schedule their job.', true);
+    return customerForm();
+  }
+  const v = { date: todayISO(), start_time: '08:00', duration_hours: 2, status: 'scheduled', assigned_to: state.me.id, ...preset };
+  const fixedCustomer = editing || (preset.customer_id && !customers.length);
+  openModal({
+    title: editing ? 'Edit job' : 'Schedule a job',
+    body: `<form novalidate>
+      <div class="field"><label>Customer *</label>${fixedCustomer && editing
+        ? `<input value="${esc(v.customer_name || '')}" disabled>`
+        : `<select name="customer_id">${customers.map((c) => `<option value="${c.id}" data-type="${esc(c.project_type)}" ${c.id === Number(v.customer_id) ? 'selected' : ''}>${esc(c.name)}${c.address ? ` — ${esc(c.address)}` : ''}</option>`).join('')}</select>`}</div>
+      <div class="field"><label>Job title *</label><input name="title" list="dl-jobtypes" value="${esc(v.title || '')}" placeholder="e.g. Weekly mow, Patio install day 1"></div>
+      <div class="grid3">
+        <div class="field"><label>Date *</label><input name="date" type="date" value="${esc(v.date)}"></div>
+        <div class="field"><label>Start time</label><input name="start_time" type="time" value="${esc(v.start_time)}"></div>
+        <div class="field"><label>Hours</label><input name="duration_hours" type="number" min="0.25" max="24" step="0.25" value="${v.duration_hours}"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label>Crew / assigned to</label><select name="assigned_to">${userOptions(v.assigned_to)}</select></div>
+        ${editing ? `<div class="field"><label>Status</label><select name="status">${['scheduled', 'completed', 'canceled'].map((s) => `<option ${s === v.status ? 'selected' : ''}>${s}</option>`).join('')}</select></div>` : ''}
+      </div>
+      <div class="field"><label>Job notes</label><textarea name="notes" placeholder="Materials, equipment, what to bring…">${esc(v.notes || '')}</textarea></div>
+      <datalist id="dl-jobtypes">${PROJECT_TYPES.map((p) => `<option value="${esc(p)}">`).join('')}</datalist>
+    </form>`,
+    foot: `<button class="btn" data-cancel>Cancel</button><button class="btn primary" data-save>${editing ? 'Save job' : 'Add to schedule'}</button>`,
+    onMount(el, close) {
+      const form = $('form', el);
+      $('[data-cancel]', el).onclick = close;
+      const sel = $('select[name=customer_id]', form);
+      const title = $('input[name=title]', form);
+      if (sel && !title.value) title.value = sel.selectedOptions[0]?.dataset.type || '';
+      if (sel) sel.onchange = () => { if (!title.dataset.touched) title.value = sel.selectedOptions[0]?.dataset.type || ''; };
+      title.oninput = () => { title.dataset.touched = '1'; };
+      $('[data-save]', el).onclick = async () => {
+        const body = formData(form);
+        if (!sel && !editing) body.customer_id = v.customer_id;
+        try {
+          await submitting($('[data-save]', el), () => (editing ? api('PATCH', `/api/jobs/${v.id}`, body) : api('POST', '/api/jobs', body)));
+          close();
+          toast(editing ? 'Job updated' : 'Job added to the schedule');
+          refresh();
+          if (onSaved) onSaved();
+        } catch (e) { showError(form, e.message); }
+      };
+    },
+  });
+}
+
+async function openJob(id) {
+  let j;
+  try {
+    j = (await api('GET', `/api/jobs/${id}`)).job;
+  } catch (e) { return toast(e.message, true); }
+  const addr = fullAddress(j.customer_address, j.customer_city, j.customer_zip);
+  openModal({
+    title: esc(j.title),
+    body: `
+      <div class="quick">
+        ${j.customer_phone ? `<a class="btn sm" href="${telHref(j.customer_phone)}">📞 Call</a><a class="btn sm" href="${smsHref(j.customer_phone)}">💬 Text</a>` : ''}
+        ${addr ? `<a class="btn sm" href="${mapsHref({ address: j.customer_address, city: j.customer_city, zip: j.customer_zip })}" target="_blank" rel="noopener">📍 Directions</a>` : ''}
+      </div>
+      <div class="detail-grid">
+        <div><div class="k">When</div><div class="v">${fmtDay(j.date)} · ${fmtTime(j.start_time)} (${j.duration_hours}h)</div></div>
+        <div><div class="k">Status</div><div class="v"><span class="pill ${j.status}">${j.status}</span></div></div>
+        <div><div class="k">Customer</div><div class="v"><a href="#" data-cust>${esc(j.customer_name)}</a></div></div>
+        <div><div class="k">Phone</div><div class="v">${esc(j.customer_phone) || '—'}</div></div>
+        <div class="full"><div class="k">Address</div><div class="v">${esc(addr) || '—'}</div></div>
+        <div><div class="k">Gate / access code</div><div class="v">${esc(j.customer_gate_code) || '—'}</div></div>
+        <div><div class="k">Crew</div><div class="v">${esc(j.assigned_name || 'Unassigned')}</div></div>
+        <div class="full"><div class="k">Project</div><div class="v">${esc(j.project_type || '')}<div style="white-space:pre-wrap" class="muted">${esc(j.project_description)}</div></div></div>
+        ${j.notes ? `<div class="full"><div class="k">Job notes</div><div class="v" style="white-space:pre-wrap">${esc(j.notes)}</div></div>` : ''}
+      </div>`,
+    foot: `<button class="btn danger left" data-del>Delete</button>
+      <button class="btn" data-edit>Edit</button>
+      <button class="btn" data-inv>Create invoice</button>
+      ${j.status === 'scheduled' ? '<button class="btn primary" data-done>✓ Mark complete</button>' : ''}`,
+    onMount(el, close) {
+      $('[data-cust]', el).onclick = (e) => { e.preventDefault(); close(); openCustomer(j.customer_id); };
+      $('[data-edit]', el).onclick = () => { close(); jobForm(j); };
+      $('[data-inv]', el).onclick = () => { close(); invoiceForm({ customer_id: j.customer_id, job_id: j.id, fromJob: j }); };
+      const done = $('[data-done]', el);
+      if (done) done.onclick = async () => {
+        try {
+          await api('PATCH', `/api/jobs/${j.id}`, { status: 'completed' });
+          close(); toast('Job marked complete'); refresh();
+          if (await confirmBox(`Nice work! Create an invoice for ${j.customer_name} now?`, 'Create invoice', false)) {
+            invoiceForm({ customer_id: j.customer_id, job_id: j.id, fromJob: j });
+          }
+        } catch (e) { toast(e.message, true); }
+      };
+      $('[data-del]', el).onclick = async () => {
+        if (!(await confirmBox('Delete this job from the schedule?', 'Delete job'))) return;
+        try { await api('DELETE', `/api/jobs/${j.id}`); close(); toast('Job deleted'); refresh(); } catch (e) { toast(e.message, true); }
+      };
+    },
+  });
+}
+
+/* ------------------------------------------------------------------ invoices */
+
+function invoicePill(i) {
+  if (i.overdue) return '<span class="pill overdue">Overdue</span>';
+  return `<span class="pill ${i.status}">${i.status[0].toUpperCase() + i.status.slice(1)}</span>`;
+}
+
+let invoiceFilter = 'all';
+VIEWS.invoices = async (view) => {
+  const { invoices } = await api('GET', '/api/invoices');
+  const filters = { all: () => true, draft: (i) => i.status === 'draft', sent: (i) => i.status === 'sent' && !i.overdue, overdue: (i) => i.overdue, paid: (i) => i.status === 'paid' };
+  const list = invoices.filter(filters[invoiceFilter]);
+  const owed = invoices.filter((i) => i.status === 'sent').reduce((s, i) => s + i.total, 0);
+  const overdue = invoices.filter((i) => i.overdue).reduce((s, i) => s + i.total, 0);
+  const drafts = invoices.filter((i) => i.status === 'draft').length;
+  view.innerHTML = `
+    <div class="page-head"><h1>Invoices</h1><div class="actions"><button class="btn primary" data-new-invoice>+ New invoice</button></div></div>
+    <div class="stats" style="grid-template-columns:repeat(3,1fr)">
+      <div class="card stat"><div class="k">Waiting on payment</div><div class="v">${money(owed)}</div></div>
+      <div class="card stat"><div class="k">Overdue</div><div class="v" style="${overdue ? 'color:var(--danger)' : ''}">${money(overdue)}</div></div>
+      <div class="card stat"><div class="k">Drafts to send</div><div class="v">${drafts}</div></div>
+    </div>
+    ${state.emailConfigured ? '' : `<div class="card card-body small" style="margin-bottom:12px;background:var(--warn-bg);border-color:#f0d9a8">
+      In this demo, "Send" opens your email app with the message filled in. The live app can email invoices directly once email is connected.</div>`}
+    <div class="toolbar"><div class="tabs">${Object.keys(filters).map((f) => `<button data-f="${f}" class="${f === invoiceFilter ? 'on' : ''}">${f[0].toUpperCase() + f.slice(1)}</button>`).join('')}</div></div>
+    <div class="card table-wrap">
+      ${list.length ? `<table class="data"><thead><tr><th>Invoice</th><th>Customer</th><th class="hide-sm">Date</th><th class="hide-sm">Due</th><th class="num">Total</th><th>Status</th></tr></thead><tbody>
+        ${list.map((i) => `<tr class="click" data-invoice="${i.id}"><td><b>${esc(i.number)}</b></td><td>${esc(i.customer_name)}</td>
+          <td class="hide-sm">${fmtDate(i.issue_date)}</td><td class="hide-sm">${fmtDate(i.due_date)}</td><td class="num"><b>${money(i.total)}</b></td><td>${invoicePill(i)}</td></tr>`).join('')}
+      </tbody></table>` : '<div class="empty">No invoices here.</div>'}
+    </div>`;
+  bindCommon(view);
+  $$('[data-f]', view).forEach((b) => { b.onclick = () => { invoiceFilter = b.dataset.f; refresh(); }; });
+};
+
+async function invoiceForm(preset = {}, onSaved) {
+  const editing = preset.id ? preset : null;
+  let customers;
+  try { customers = (await api('GET', '/api/customers')).customers; } catch (e) { return toast(e.message, true); }
+  if (!customers.length) { toast('Add a customer before creating an invoice.', true); return customerForm(); }
+  const s = state.settings;
+  const issue = editing ? editing.issue_date : todayISO();
+  const due = editing ? editing.due_date : addDays(issue, Number(s.invoice_terms_days) || 14);
+  let items = editing ? editing.items.map((i) => ({ ...i })) : [];
+  if (!items.length && preset.fromJob) items.push({ description: `${preset.fromJob.title} — ${fmtDate(preset.fromJob.date)}`, quantity: 1, unit_price: '' });
+  if (!items.length) {
+    const cust = customers.find((c) => c.id === Number(preset.customer_id));
+    items.push({ description: cust?.project_type || '', quantity: 1, unit_price: cust?.estimated_value || '' });
+  }
+  const custId = editing ? editing.customer_id : Number(preset.customer_id) || customers[0].id;
+
+  openModal({
+    title: editing ? `Edit invoice ${esc(editing.number)}` : 'New invoice',
+    wide: true,
+    body: `<form novalidate>
+      <div class="grid2">
+        <div class="field"><label>Customer *</label><select name="customer_id" ${editing ? 'disabled' : ''}>${customers.map((c) => `<option value="${c.id}" ${c.id === custId ? 'selected' : ''}>${esc(c.name)}</option>`).join('')}</select></div>
+        <div class="field"><label>For job (optional)</label><select name="job_id"><option value="">—</option></select></div>
+      </div>
+      <div class="grid3">
+        <div class="field"><label>Invoice date</label><input name="issue_date" type="date" value="${issue}"></div>
+        <div class="field"><label>Due date</label><input name="due_date" type="date" value="${due}"></div>
+        <div class="field"><label>Sales tax %</label><input name="tax_rate" type="number" min="0" max="100" step="0.001" value="${editing ? editing.tax_rate : Number(s.default_tax_rate) || 0}"></div>
+      </div>
+      <div class="form-section">Line items</div>
+      <table class="items"><thead><tr><th style="width:55%">Description</th><th>Qty</th><th>Rate ($)</th><th style="text-align:right">Amount</th><th></th></tr></thead><tbody></tbody></table>
+      <div class="presets"><button type="button" class="btn sm" data-add-line>+ Add line</button>
+        ${SERVICE_PRESETS.map(([d, p], i) => `<button type="button" class="btn sm ghost" data-preset="${i}">+ ${esc(d)}</button>`).join('')}</div>
+      <div class="totals"><div><span>Subtotal</span><span data-sub></span></div><div><span>Tax</span><span data-tax></span></div><div class="grand"><span>Total</span><span data-total></span></div></div>
+      <div class="field" style="margin-top:14px"><label>Notes to customer</label><textarea name="notes" placeholder="Thanks for your business! Warranty info, next service date…">${esc(editing ? editing.notes : '')}</textarea></div>
+    </form>`,
+    foot: `<button class="btn" data-cancel>Cancel</button><button class="btn" data-save>${editing ? 'Save changes' : 'Save draft'}</button>${editing ? '' : '<button class="btn primary" data-save-send>Save & send</button>'}`,
+    onMount(el, close) {
+      const form = $('form', el);
+      const tbody = $('tbody', el);
+      const custSel = $('select[name=customer_id]', form);
+      const jobSel = $('select[name=job_id]', form);
+
+      const loadJobs = async () => {
+        try {
+          const { jobs } = await api('GET', `/api/customers/${custSel.value}`);
+          const selected = editing ? editing.job_id : preset.job_id;
+          jobSel.innerHTML = '<option value="">—</option>' + jobs.map((j) => `<option value="${j.id}" ${j.id === Number(selected) ? 'selected' : ''}>${esc(j.title)} · ${fmtDate(j.date)}</option>`).join('');
+        } catch { /* optional */ }
+      };
+      loadJobs();
+      custSel.onchange = loadJobs;
+
+      const renderItems = () => {
+        tbody.innerHTML = items.map((it, i) => `<tr>
+          <td><input data-i="${i}" data-k="description" value="${esc(it.description)}" placeholder="Service or material" aria-label="Description"></td>
+          <td><input data-i="${i}" data-k="quantity" type="number" min="0" step="any" value="${it.quantity}" aria-label="Quantity"></td>
+          <td><input data-i="${i}" data-k="unit_price" type="number" min="0" step="0.01" value="${it.unit_price}" aria-label="Rate"></td>
+          <td class="amt" data-amt="${i}"></td>
+          <td><button type="button" class="x" data-rm="${i}" aria-label="Remove line">&times;</button></td></tr>`).join('');
+        $$('input', tbody).forEach((inp) => { inp.oninput = () => { items[inp.dataset.i][inp.dataset.k] = inp.value; totals(); }; });
+        $$('[data-rm]', tbody).forEach((b) => { b.onclick = () => { items.splice(Number(b.dataset.rm), 1); if (!items.length) items.push({ description: '', quantity: 1, unit_price: '' }); renderItems(); }; });
+        totals();
+      };
+      const totals = () => {
+        let sub = 0;
+        items.forEach((it, i) => {
+          const amt = (Number(it.quantity) || 0) * (Number(it.unit_price) || 0);
+          sub += amt;
+          const cell = $(`[data-amt="${i}"]`, tbody); if (cell) cell.textContent = money(amt);
+        });
+        const tax = Math.round(sub * (Number(form.tax_rate.value) || 0)) / 100;
+        $('[data-sub]', el).textContent = money(sub);
+        $('[data-tax]', el).textContent = money(tax);
+        $('[data-total]', el).textContent = money(sub + tax);
+      };
+      form.tax_rate.oninput = totals;
+      $('[data-add-line]', el).onclick = () => { items.push({ description: '', quantity: 1, unit_price: '' }); renderItems(); $$('input[data-k=description]', tbody).pop().focus(); };
+      $$('[data-preset]', el).forEach((b) => {
+        b.onclick = () => {
+          const [d, p] = SERVICE_PRESETS[Number(b.dataset.preset)];
+          const blank = items.findIndex((it) => !it.description && !it.unit_price);
+          if (blank >= 0) items[blank] = { description: d, quantity: 1, unit_price: p }; else items.push({ description: d, quantity: 1, unit_price: p });
+          renderItems();
+        };
+      });
+      renderItems();
+      $('[data-cancel]', el).onclick = close;
+
+      const save = async (send, btn) => {
+        const body = formData(form);
+        body.customer_id = custSel.value;
+        body.items = items.filter((it) => String(it.description).trim());
+        try {
+          const { invoice } = await submitting(btn, () => (editing ? api('PATCH', `/api/invoices/${editing.id}`, body) : api('POST', '/api/invoices', body)));
+          close();
+          toast(editing ? 'Invoice updated' : `Invoice ${invoice.number} created`);
+          refresh();
+          if (onSaved) await onSaved();
+          if (send) sendInvoice(invoice.id); else if (!editing) openInvoice(invoice.id);
+        } catch (e) { showError(form, e.message); }
+      };
+      $('[data-save]', el).onclick = (e) => save(false, e.currentTarget);
+      const ss = $('[data-save-send]', el);
+      if (ss) ss.onclick = (e) => save(true, e.currentTarget);
+    },
+  });
+}
+
+async function openInvoice(id) {
+  let inv;
+  try { inv = (await api('GET', `/api/invoices/${id}`)).invoice; } catch (e) { return toast(e.message, true); }
+  openModal({
+    title: `Invoice ${esc(inv.number)} ${invoicePill(inv)}`,
+    wide: true,
+    body: `
+      <div class="quick">
+        <span class="small muted" style="align-self:center">This is what your customer sees. In the live app they get a private link to view, print or save it as a PDF.</span>
+        ${inv.sent_at ? `<span class="small muted" style="align-self:center">Last sent ${fmtStamp(inv.sent_at)}</span>` : ''}
+        ${inv.paid_at ? `<span class="small muted" style="align-self:center">Paid ${fmtStamp(inv.paid_at)}</span>` : ''}
+      </div>
+      <iframe srcdoc="${esc(inv.public_html)}" title="Invoice preview" style="width:100%;height:560px;border:1px solid var(--border);border-radius:10px;background:#fff"></iframe>`,
+    foot: `
+      ${isAdmin() ? '<button class="btn danger left" data-del>Delete</button>' : '<span class="left"></span>'}
+      ${inv.status !== 'void' && inv.status !== 'paid' ? '<button class="btn" data-void>Void</button>' : ''}
+      ${inv.status !== 'paid' ? '<button class="btn" data-edit>Edit</button>' : '<button class="btn" data-unpay>Mark unpaid</button>'}
+      ${inv.status !== 'paid' && inv.status !== 'void' ? '<button class="btn" data-paid>✓ Mark paid</button><button class="btn primary" data-send>✉️ Send to customer</button>' : ''}
+      ${inv.status === 'void' ? '<button class="btn" data-unvoid>Restore as draft</button>' : ''}`,
+    onMount(el, close) {
+      const setStatus = async (status, msg) => {
+        try { await api('PATCH', `/api/invoices/${id}`, { status }); close(); toast(msg); refresh(); openInvoice(id); } catch (e) { toast(e.message, true); }
+      };
+      const on = (sel, fn) => { const b = $(sel, el); if (b) b.onclick = fn; };
+      on('[data-copy]', async () => {
+        try { await navigator.clipboard.writeText(inv.public_url); toast('Link copied — paste it in a text or email'); } catch { prompt('Copy this link:', inv.public_url); }
+      });
+      on('[data-edit]', () => { close(); invoiceForm(inv, null); });
+      on('[data-send]', () => { close(); sendInvoice(id); });
+      on('[data-paid]', () => setStatus('paid', 'Marked as paid 💰'));
+      on('[data-unpay]', () => setStatus('sent', 'Marked unpaid'));
+      on('[data-unvoid]', () => setStatus('draft', 'Restored as draft'));
+      on('[data-void]', async () => { if (await confirmBox('Void this invoice? The customer will see it as void.', 'Void invoice')) setStatus('void', 'Invoice voided'); });
+      on('[data-del]', async () => {
+        if (!(await confirmBox(`Permanently delete invoice ${inv.number}?`, 'Delete invoice'))) return;
+        try { await api('DELETE', `/api/invoices/${id}`); close(); toast('Invoice deleted'); refresh(); } catch (e) { toast(e.message, true); }
+      });
+    },
+  });
+}
+
+async function sendInvoice(id) {
+  let inv;
+  try { inv = (await api('GET', `/api/invoices/${id}`)).invoice; } catch (e) { return toast(e.message, true); }
+  const s = state.settings;
+  const defaultMsg = `Hi ${inv.customer_name},\n\nThank you for choosing ${s.company_name}! Your invoice ${inv.number} for ${money(inv.total)} is due ${fmtDate(inv.due_date)}.\n\nView your invoice online: ${inv.public_url}\n\nThanks,\n${state.me.name}\n${s.company_name}`;
+  openModal({
+    title: `Send invoice ${esc(inv.number)}`,
+    body: `<form novalidate>
+      ${state.emailConfigured ? '' : '<div class="small" style="background:var(--warn-bg);padding:10px 12px;border-radius:8px;margin-bottom:12px">Your email app will open with this message ready to send. You can also copy the link and text it.</div>'}
+      <div class="field"><label>Customer email</label><input name="to" type="email" value="${esc(inv.customer_email)}" placeholder="customer@example.com"></div>
+      <div class="field"><label>Message</label><textarea name="message" style="min-height:200px">${esc(defaultMsg)}</textarea></div>
+      <div class="small muted">Total: <b>${money(inv.total)}</b> · Due ${fmtDate(inv.due_date)}</div>
+    </form>`,
+    foot: `${inv.customer_phone ? `<a class="btn left" data-sms href="${smsHref(inv.customer_phone)}?&body=${encodeURIComponent(`Hi ${inv.customer_name}, here's your ${s.company_name} invoice for ${money(inv.total)}: ${inv.public_url}`)}">💬 Text link instead</a>` : ''}
+      <button class="btn" data-cancel>Cancel</button><button class="btn primary" data-go>${state.emailConfigured ? 'Send email' : 'Open email app'}</button>`,
+    onMount(el, close) {
+      const form = $('form', el);
+      $('[data-cancel]', el).onclick = close;
+      const sms = $('[data-sms]', el);
+      if (sms) sms.addEventListener('click', async () => {
+        try { await api('POST', `/api/invoices/${id}/send`, { channel: 'text' }); toast('Marked as sent — finish in your messages app'); } catch (err) { toast(err.message, true); }
+        close(); refresh();
+      });
+      $('[data-go]', el).onclick = async (e) => {
+        const body = formData(form);
+        try {
+          const r = await submitting(e.currentTarget, () => api('POST', `/api/invoices/${id}/send`, body));
+          close();
+          if (r.emailed) toast(`Invoice emailed to ${r.to}`);
+          else {
+            window.location.href = `mailto:${encodeURIComponent(r.to)}?subject=${encodeURIComponent(r.subject)}&body=${encodeURIComponent(r.message)}`;
+            toast('Marked as sent — finish sending in your email app');
+          }
+          refresh();
+        } catch (err) { showError(form, err.message); }
+      };
+    },
+  });
+}
+
+/* ------------------------------------------------------------------ team (admin) */
+
+VIEWS.team = async (view) => {
+  await loadUsers();
+  view.innerHTML = `
+    <div class="page-head"><div><h1>Team</h1><div class="muted small">Add employees, give admin access, reset passwords and turn off accounts for people who leave.</div></div>
+      <div class="actions"><button class="btn primary" data-add>+ Add team member</button></div></div>
+    <div class="card table-wrap"><table class="data"><thead><tr><th>Name</th><th class="hide-sm">Email</th><th class="hide-sm">Phone</th><th>Role</th><th>Status</th><th></th></tr></thead><tbody>
+      ${state.users.map((u) => `<tr>
+        <td><b>${esc(u.name)}</b>${u.id === state.me.id ? ' <span class="small muted">(you)</span>' : ''}</td>
+        <td class="hide-sm">${esc(u.email)}</td><td class="hide-sm">${esc(u.phone)}</td>
+        <td><span class="pill role-${u.role}">${u.role === 'admin' ? 'Admin' : 'Employee'}</span></td>
+        <td>${u.active ? 'Active' : '<span class="pill void">Deactivated</span>'}</td>
+        <td style="text-align:right;white-space:nowrap">
+          ${u.id !== state.me.id ? `<button class="btn sm" data-role="${u.id}">${u.role === 'admin' ? 'Remove admin' : 'Make admin'}</button>` : ''}
+          <button class="btn sm" data-edit="${u.id}">Edit</button>
+        </td></tr>`).join('')}
+    </tbody></table></div>
+    <p class="small muted">Admins can manage the team, change company settings and delete customers or invoices. Employees can add and update customers, jobs and invoices.</p>`;
+  $('[data-add]', view).onclick = () => userForm();
+  $$('[data-edit]', view).forEach((b) => { b.onclick = () => userForm(state.users.find((u) => u.id === Number(b.dataset.edit))); });
+  $$('[data-role]', view).forEach((b) => {
+    b.onclick = async () => {
+      const u = state.users.find((x) => x.id === Number(b.dataset.role));
+      const role = u.role === 'admin' ? 'employee' : 'admin';
+      if (!(await confirmBox(role === 'admin' ? `Give ${u.name} full admin access?` : `Remove admin access from ${u.name}?`, role === 'admin' ? 'Make admin' : 'Remove admin', role !== 'admin'))) return;
+      try { await api('PATCH', `/api/users/${u.id}`, { role }); toast(`${u.name} is now ${role === 'admin' ? 'an admin' : 'an employee'}`); refresh(); } catch (e) { toast(e.message, true); }
+    };
+  });
+};
+
+function userForm(u = null) {
+  const self = u && u.id === state.me.id;
+  openModal({
+    title: u ? `Edit ${esc(u.name)}` : 'Add team member',
+    body: `<form novalidate>
+      <div class="grid2">
+        <div class="field"><label>Name *</label><input name="name" value="${esc(u?.name)}"></div>
+        <div class="field"><label>Phone</label><input name="phone" type="tel" value="${esc(u?.phone)}"></div>
+        <div class="field span2"><label>Email (used to sign in) *</label><input name="email" type="email" value="${esc(u?.email)}"></div>
+        <div class="field"><label>${u ? 'Reset password (leave blank to keep)' : 'Temporary password * (8+ chars)'}</label><input name="password" type="text" autocomplete="off"></div>
+        <div class="field"><label>Role</label><select name="role" ${self ? 'disabled' : ''}>
+          <option value="employee" ${u?.role !== 'admin' ? 'selected' : ''}>Employee</option><option value="admin" ${u?.role === 'admin' ? 'selected' : ''}>Admin</option></select></div>
+      </div>
+      ${u ? '' : '<p class="small muted">Share the email and temporary password with them. They can change it under Settings after signing in.</p>'}
+    </form>`,
+    foot: `${u && !self ? `<button class="btn ${u.active ? 'danger' : ''} left" data-toggle>${u.active ? 'Deactivate account' : 'Reactivate account'}</button>` : ''}
+      <button class="btn" data-cancel>Cancel</button><button class="btn primary" data-save>${u ? 'Save' : 'Add member'}</button>`,
+    onMount(el, close) {
+      const form = $('form', el);
+      $('[data-cancel]', el).onclick = close;
+      $('[data-save]', el).onclick = async (e) => {
+        const body = formData(form);
+        if (self) delete body.role;
+        try {
+          await submitting(e.currentTarget, () => (u ? api('PATCH', `/api/users/${u.id}`, body) : api('POST', '/api/users', body)));
+          close(); toast(u ? 'Saved' : `${body.name} added to the team`);
+          await loadUsers();
+          if (self) { state.me = (await api('GET', '/api/me')).user; renderShell(); route(); } else refresh();
+        } catch (err) { showError(form, err.message); }
+      };
+      const t = $('[data-toggle]', el);
+      if (t) t.onclick = async () => {
+        if (u.active && !(await confirmBox(`Deactivate ${u.name}? They will be signed out and can't log in. Their history stays.`, 'Deactivate'))) return;
+        try { await api('PATCH', `/api/users/${u.id}`, { active: !u.active }); close(); toast(u.active ? 'Account deactivated' : 'Account reactivated'); refresh(); } catch (err) { toast(err.message, true); }
+      };
+    },
+  });
+}
+
+/* ------------------------------------------------------------------ settings */
+
+VIEWS.company = async (view) => {
+  const s = state.settings;
+  const ro = isAdmin() ? '' : 'disabled';
+  view.innerHTML = `
+    <div class="page-head"><h1>Settings</h1></div>
+    <div class="dash-grid">
+      <form class="card" data-company novalidate>
+        <div class="card-head"><h2>Company & invoices</h2>${isAdmin() ? '' : '<span class="small muted">Admins only</span>'}</div>
+        <div class="card-body">
+          <div class="field"><label>Company name</label><input name="company_name" value="${esc(s.company_name)}" ${ro}></div>
+          <div class="grid2">
+            <div class="field"><label>Phone</label><input name="company_phone" value="${esc(s.company_phone)}" ${ro}></div>
+            <div class="field"><label>Email (customers reply here)</label><input name="company_email" type="email" value="${esc(s.company_email)}" ${ro}></div>
+          </div>
+          <div class="field"><label>Mailing address</label><textarea name="company_address" style="min-height:60px" ${ro}>${esc(s.company_address)}</textarea></div>
+          <div class="grid2">
+            <div class="field"><label>Default sales tax %</label><input name="default_tax_rate" type="number" min="0" max="100" step="0.001" value="${esc(s.default_tax_rate)}" ${ro}></div>
+            <div class="field"><label>Payment due (days)</label><input name="invoice_terms_days" type="number" min="0" max="365" value="${esc(s.invoice_terms_days)}" ${ro}></div>
+          </div>
+          <div class="field"><label>How customers pay (shown on every invoice)</label><textarea name="payment_instructions" ${ro}>${esc(s.payment_instructions)}</textarea></div>
+          <div class="small muted" style="margin-bottom:12px">Invoice email: <b>${state.emailConfigured ? 'Connected — invoices are emailed directly' : 'Not connected — invoices open in your email app'}</b></div>
+          ${isAdmin() ? '<button class="btn primary">Save company settings</button>' : ''}
+        </div>
+      </form>
+      <form class="card" data-pass novalidate style="align-self:start">
+        <div class="card-head"><h2>My password</h2></div>
+        <div class="card-body">
+          <div class="field"><label>Current password</label><input name="current" type="password" autocomplete="current-password"></div>
+          <div class="field"><label>New password (8+ characters)</label><input name="password" type="password" autocomplete="new-password"></div>
+          <button class="btn primary">Change password</button>
+        </div>
+      </form>
+    </div>`;
+  const company = $('[data-company]', view);
+  company.onsubmit = async (e) => {
+    e.preventDefault();
+    try {
+      state.settings = (await submitting($('button', company), () => api('PUT', '/api/settings', formData(company)))).settings;
+      toast('Settings saved');
+    } catch (err) { showError($('.card-body', company), err.message); }
+  };
+  const pass = $('[data-pass]', view);
+  pass.onsubmit = async (e) => {
+    e.preventDefault();
+    try { await submitting($('button', pass), () => api('PUT', '/api/me/password', formData(pass))); pass.reset(); toast('Password changed'); } catch (err) { showError($('.card-body', pass), err.message); }
+  };
+};
+
+boot();
+</script>
+</body>
+</html>
