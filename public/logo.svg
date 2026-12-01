@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Yard Bros logo">
+  <defs>
+    <clipPath id="ring"><circle cx="200" cy="170" r="138"/></clipPath>
+  </defs>
+  <circle cx="200" cy="170" r="150" fill="#fff"/>
+  <path d="M62 222 A142 142 0 1 1 338 222" fill="none" stroke="#1d4a1f" stroke-width="10"/>
+  <path d="M80 226 A124 124 0 1 1 320 226" fill="none" stroke="#5fa82e" stroke-width="5"/>
+  <g clip-path="url(#ring)" fill="#1d4a1f">
+    <!-- left bro -->
+    <path d="M134 76 q22-12 44 0 l2 8 h8 v6 h-56 z"/>
+    <circle cx="157" cy="98" r="20"/>
+    <path d="M118 140 q4-22 24-24 h30 q20 2 24 24 l4 100 h-90 z"/>
+    <!-- right bro -->
+    <path d="M214 104 q18-10 36 0 l2 7 h7 v5 h-47 z"/>
+    <circle cx="232" cy="122" r="17"/>
+    <path d="M202 158 q4-18 20-19 h22 q16 1 20 19 l4 82 h-70 z"/>
+  </g>
+  <g fill="#5fa82e">
+    <path d="M90 232 l10-34 4 30 8-40 6 38 10-30 2 30 12-36 4 34 10-26 4 28 14-38 2 36 10-30 6 32 10-40 4 36 12-30 2 30 10-34 6 32 8-28 4 28 14-36 0 36 10-24 4 22 z"/>
+  </g>
+  <text x="200" y="298" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="96" fill="#1d4a1f" letter-spacing="2">YARD</text>
+  <rect x="70" y="318" width="56" height="5" fill="#5fa82e"/><rect x="78" y="330" width="48" height="5" fill="#5fa82e"/>
+  <rect x="274" y="318" width="56" height="5" fill="#5fa82e"/><rect x="274" y="330" width="48" height="5" fill="#5fa82e"/>
+  <text x="200" y="346" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="46" fill="#5fa82e" letter-spacing="6">BROS</text>
+  <path d="M180 392 l8-30 6 22 6-30 6 30 6-22 8 30 z" fill="#5fa82e"/>
+</svg>

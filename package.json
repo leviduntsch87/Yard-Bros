@@ -1,0 +1,18 @@
+{
+  "name": "yard-bros-crm",
+  "version": "1.0.0",
+  "description": "Yard Bros landscaping CRM: customer pipeline, job schedule and team accounts",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.22.3",
+    "nodemailer": "^6.10.1"
+  }
+}
